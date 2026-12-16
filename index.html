@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Śaṅkaradigvijaya</title>
+<style>
+@font-face{font-family:"Adishila";src:url("assets/Adishila.ttf") format("truetype");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Adishila";src:url("assets/AdishilaSemiBoldB.ttf") format("truetype");font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:"Noto Serif";src:url("assets/NotoSerif-Regular.ttf") format("truetype");font-weight:400;font-style:normal;font-display:swap}
+
+:root{--bg:#fff;--fg:#1d1b1a;--mut:#6b6460;--line:#ded8d3;--acc:#a8321c;--d:#a8321c;--a:#2c5f8a;--soft:#f7f4f1}
+@media(prefers-color-scheme:dark){:root{--bg:#171514;--fg:#e9e4df;--mut:#a49b94;--line:#3a3532;--acc:#ee8a70;--d:#ee8a70;--a:#86b7e0;--soft:#211e1c}}
+*{box-sizing:border-box}
+html{scroll-padding-top:4rem}
+body{margin:0;background:var(--bg);color:var(--fg);font:1rem/1.65 "Noto Serif",Georgia,serif;overflow-wrap:break-word}
+[lang=sa]{font-family:"Adishila","Sanskrit 2003","Noto Serif Devanagari",serif;font-style:normal;font-size:1.2em;line-height:1.6}
+main{max-width:46rem;margin:0 auto;padding:1.5rem 1.1rem 5rem}
+a{color:var(--acc);text-decoration:none}a:hover{text-decoration:underline}
+:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+h1{font-size:1.7rem;line-height:1.35;margin:1.2rem 0 .2rem;font-weight:400;text-align:center}
+h1 [lang=sa]{font-size:1.25em;font-weight:700}
+.sub{text-align:center;color:var(--mut);margin:.2rem 0 1rem}
+.nav{display:flex;justify-content:space-between;gap:1rem;color:var(--mut)}
+#bar{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line)}
+#bar form{max-width:46rem;margin:0 auto;padding:.5rem 1.1rem;display:flex;flex-wrap:wrap;gap:.35rem .9rem;align-items:center;font-size:.85rem}
+#bar label{display:flex;align-items:center;gap:.35rem;white-space:nowrap}
+#bar input[type=number]{width:4.2rem;font:inherit;padding:.15rem .35rem;color:inherit;background:var(--soft);border:1px solid var(--line);border-radius:4px}
+input[type=checkbox]{accent-color:var(--acc)}
+#bar .go{margin-left:auto}
+.v{position:relative;border-top:1px solid var(--line);padding:1.7rem 0 1.3rem}
+.num{position:absolute;right:0;top:1.5rem;font-family:"Adishila",serif;font-size:1.25rem}
+.mula{font-size:1.5rem;line-height:1.65;margin:0 2.4rem .9rem 0;font-weight:700}
+.tr{font-size:1.08rem;margin:0 0 .9rem}
+details{margin:.55rem 0}
+summary{cursor:pointer;color:var(--mut);font-size:.88rem}
+summary [lang=sa]{color:var(--fg);font-size:1.25em;margin-right:.35rem}
+dl{margin:.4rem 0 .8rem}
+dl div{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:1rem;padding:.2rem 0;border-bottom:1px solid var(--line)}
+dt{font-size:1.1rem!important}dd{margin:0;font-size:.92rem}
+.t{border-left:2px solid var(--c);padding-left:1rem}
+.D{--c:var(--d)}.A{--c:var(--a)}
+.t summary [lang=sa],.ref [lang=sa]{color:var(--c)}
+.t p{margin:.5rem 0}
+.t .sa{font-size:1.12rem;margin-top:1rem}
+.t .en{font-size:.95rem;color:color-mix(in srgb,var(--fg) 78%,var(--bg))}.t .en b{color:var(--fg)}
+.t .vs{padding-left:1.6rem}
+.ref{font-size:.88rem;color:var(--mut);margin:.5rem 0}
+.notes{font-size:.88rem;background:var(--soft);padding:.6rem 1rem;margin-top:1rem;border-radius:4px}
+.notes h3{font-size:.88rem;margin:0;font-weight:400;color:var(--mut)}.notes ul{margin:.2rem 0;padding-left:1.1rem}
+body.nosa .t .sa{display:none}
+.wip{background:var(--soft);padding:.6rem 1rem;border-radius:4px;font-size:.92rem;margin:1rem 0}
+.toc{list-style:none;padding:0}.toc li{border-top:1px solid var(--line);padding:.9rem 0;display:grid;grid-template-columns:2.2rem 1fr;gap:.4rem}
+.toc .n{font-family:"Adishila",serif;font-size:1.35rem;color:var(--mut)}.toc .ti [lang=sa]{font-size:1.4rem;font-weight:700;display:block}
+.toc p{margin:.15rem 0;color:var(--mut);font-size:.92rem}
+@media print{#bar,.nav{display:none}main{max-width:none;padding:0}.v{break-inside:auto}.mula,.tr{break-inside:avoid}}
+</style>
+</head>
+<body>
+<main><h1><span lang="sa">श्रीमच्छङ्करदिग्विजयः</span></h1><p class="sub">The Śaṅkaradigvijaya of Mādhava-Vidyāraṇya, with two commentaries</p>
+<p>A verse-by-verse English translation of the poem on the life of Śaṅkara, with its commentaries in Sanskrit and English.
+The verses are translated as the <i>Ḍiṇḍima</i> of Dhanapati Sūri explains them. The extracts from the <i>Advaitarājyalakṣmī</i> printed with it are given separately.</p>
+<p>In the translations, [square brackets] mark words supplied for the sense. In the commentaries, <b>bold</b> marks the words of the verse being explained.</p><ol class="toc"><li><span class="n">१</span><div class="ti"><a href="chapter_01.html"><span lang="sa">उपोद्घातः</span>Introduction</a><p>The poet's prologue and table of contents. The gods appeal to Śiva, who promises to be born as Śaṅkara; Skanda descends first, as Kumārila, and defeats the Buddhists at King Sudhanvan's court.</p><p>98 verses.</p></div></li><li><span class="n">२</span><div class="ti"><a href="chapter_02.html"><span lang="sa">आचार्यजन्मादिकथनम्</span>The teacher's birth</a><p>Śaṅkara's birth, and what led to it.</p><p>93 verses.</p></div></li><li><span class="n">३</span><div class="ti"><a href="chapter_03.html"><span lang="sa">देवावतारः</span>The descents of the gods</a><p>The births of the gods who come down to help him.</p><p>83 verses.</p></div></li><li><span class="n">४</span><div class="ti"><a href="chapter_04.html"><span lang="sa">कौमारचरितवर्णनम्</span>His boyhood</a><p>His life before his eighth year.</p><p>110 verses.</p></div></li><li><span class="n">५</span><div class="ti"><a href="chapter_05.html"><span lang="sa">संन्यासग्रहणम्</span>Taking up renunciation</a><p>He takes leave of his mother, finds his teacher Govinda on the Narmadā, holds back a flood in a water pot, and is sent to Kāśī.</p><p>172 verses.</p></div></li><li><span class="n">६</span><div class="ti"><a href="chapter_06.html"><span lang="sa">आत्मविद्याप्रतिष्ठा</span>The knowledge of the Self established</a><p>Sanandana becomes his first pupil and earns the name Padmapāda. Śiva meets him in Kāśī as an outcaste with four dogs and bids him write the commentaries, which he does at Badarī; the Pāśupatas are refuted, and the commentary is praised.</p><p>107 verses.</p></div></li><li><span class="n">७</span><div class="ti"><a href="chapter_07.html"><span lang="sa">व्यासदर्शनादिचरितवर्णनम्</span>The meeting with Vyāsa</a><p>An old Brahman disputes with him for eight days on one aphorism, and proves to be Vyāsa, who praises the commentary and doubles his sixteen years. At Prayāga he finds Kumārila dying in a fire of chaff, hears his story, and is sent on to Maṇḍana Miśra.</p><p>121 verses.</p></div></li><li><span class="n">८</span><div class="ti"><a href="chapter_08.html"><span lang="sa">श्रीमदाचार्यमण्डनमिश्रसंवादः</span>The debate with Maṇḍana Miśra</a><p>He comes down into Maṇḍana’s closed house during a śrāddha; they trade insults, then agree to debate, the loser to take up the winner’s way of life. Maṇḍana’s wife Ubhayabhāratī, Sarasvatī on earth, is umpire, and hangs a garland on each. They argue over “You are that” until Maṇḍana’s garland fades.</p><p>136 verses.</p></div></li><li><span class="n">९</span><div class="ti"><a href="chapter_09.html"><span lang="sa">श्रीमदाचार्यसरस्वतीसंवादः</span>The debate with Sarasvatī</a><p>Śaṅkara explains what Jaimini really meant, Jaimini himself confirms it, and Maṇḍana submits. His wife debates in his place for seventeen days and then asks about the science of love. Śaṅkara takes a month’s grace, justifies the plan to Padmapāda, leaves his body in a cave, and enters that of the dead King Amaraka.</p><p>109 verses.</p></div></li><li><span class="n">१०</span><div class="ti"><a href="chapter_10.html"><span lang="sa">राजदेहप्रवेशादिकथनम्</span>Entering the king's body</a><p>By yoga he enters the body of King Amaraka, who reigns so well that the ministers guess the truth and order lifeless bodies burned. His pupils come as singers and wake him with the song “That truth are you”. He regains his burning body, Sarasvatī returns to heaven, Maṇḍana is taught and becomes Sureśvara, and Śaṅkara goes south to Śrīśaila.</p><p>119 verses.</p></div></li><li><span class="n">११</span><div class="ti"><a href="chapter_11.html"><span lang="sa">उग्रभैरववधः</span>The death of Ugrabhairava</a><p>At Śrīśaila the Kāpālika Ugrabhairava begs for Śaṅkara’s head, and Śaṅkara agrees to give it. As the sword is raised, Padmapāda becomes the Man-Lion and tears the man apart; Śaṅkara calms him with a hymn.</p><p>75 verses.</p></div></li><li><span class="n">१२</span><div class="ti"><a href="chapter_12.html"><span lang="sa">हस्तामलकादीनां शिष्यत्वेन ग्रहणम्</span>Hastāmalaka and Toṭaka become disciples</a><p>At Gokarṇa, Hariśaṅkara and Mūkāmbikā he praises the gods and a dead child is given back to life. A silent boy proves to be the knower Hastāmalaka; at Śṛṅgeri Śaṅkara founds the shrine of Śāradā, and the slow pupil Giri becomes Toṭaka.</p><p>89 verses.</p></div></li><li><span class="n">१३</span><div class="ti"><a href="chapter_13.html"><span lang="sa">ब्रह्मविद्याविचारः</span>Inquiry into the knowledge of Brahman</a><p>Sureśvara is asked to write a Vārttika on the great commentary, but the other pupils mistrust a former ritualist. He writes the Naiṣkarmyasiddhi instead and answers every charge; then come the Vārttikas on two Upaniṣads, Padmapāda’s Pañcapādikā, and a promise that he will return as Vācaspati.</p><p>75 verses.</p></div></li><li><span class="n">१४</span><div class="ti"><a href="chapter_14.html"><span lang="sa">पद्मपादतीर्थयात्रावर्णनम्</span>Padmapāda's pilgrimage</a><p>Śaṅkara performs his mother’s last rites alone. Padmapāda goes on pilgrimage to Rāmeśvaram; his uncle burns the book he left behind. Śaṅkara recites it again from memory, and with it the lost plays of King Rājaśekhara.</p><p>175 verses.</p></div></li><li><span class="n">१५</span><div class="ti"><span lang="sa">आचार्यकृतदिग्विजयवर्णनम्</span>The conquest of the quarters<p>His tour of victory through all the regions.</p><p>173 verses. Not translated yet.</p></div></li><li><span class="n">१६</span><div class="ti"><span lang="sa">श्रीमदाचार्याणां शारदापीठवासवर्णनम्</span>On the seat of Śāradā<p>He takes his place on the seat of omniscience.</p><p>107 verses. Not translated yet.</p></div></li></ol><p class="sub" style="text-align:left">Sources: the verses from the sanskritdocuments.org text, corrected against the ṭīkā edition; the commentaries from a scan of that edition.
+The translation was made by an AI model, Claude, from the Sanskrit, and has not been reviewed by a scholar.</p></main>
+</body>
+</html>

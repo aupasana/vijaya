@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>30. Purī and Ujjayinī — Śaṅkaravijayavilāsa</title>
+<style>
+@font-face{font-family:"Adishila";src:url("assets/Adishila.ttf") format("truetype");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Adishila";src:url("assets/AdishilaSemiBoldB.ttf") format("truetype");font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:"Noto Serif";src:url("assets/NotoSerif-Regular.ttf") format("truetype");font-weight:400;font-style:normal;font-display:swap}
+
+:root{--bg:#fff;--fg:#1d1b1a;--mut:#6b6460;--line:#ded8d3;--acc:#a8321c;--d:#a8321c;--a:#2c5f8a;--soft:#f7f4f1}
+@media(prefers-color-scheme:dark){:root{--bg:#171514;--fg:#e9e4df;--mut:#a49b94;--line:#3a3532;--acc:#ee8a70;--d:#ee8a70;--a:#86b7e0;--soft:#211e1c}}
+*{box-sizing:border-box}
+html{scroll-padding-top:4rem}
+body{margin:0;background:var(--bg);color:var(--fg);font:1rem/1.65 "Noto Serif",Georgia,serif;overflow-wrap:break-word}
+[lang=sa]{font-family:"Adishila","Sanskrit 2003","Noto Serif Devanagari",serif;font-style:normal;font-size:1.2em;line-height:1.6}
+main{max-width:46rem;margin:0 auto;padding:1.5rem 1.1rem 5rem}
+a{color:var(--acc);text-decoration:none}a:hover{text-decoration:underline}
+:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+h1{font-size:1.7rem;line-height:1.35;margin:1.2rem 0 .2rem;font-weight:400;text-align:center}
+h1 [lang=sa]{font-size:1.25em;font-weight:700}
+.sub{text-align:center;color:var(--mut);margin:.2rem 0 1rem}
+.nav{display:flex;justify-content:space-between;gap:1rem;color:var(--mut)}
+#bar{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line)}
+#bar form{max-width:46rem;margin:0 auto;padding:.5rem 1.1rem;display:flex;flex-wrap:wrap;gap:.35rem .9rem;align-items:center;font-size:.85rem}
+#bar label{display:flex;align-items:center;gap:.35rem;white-space:nowrap}
+#bar input[type=number]{width:4.2rem;font:inherit;padding:.15rem .35rem;color:inherit;background:var(--soft);border:1px solid var(--line);border-radius:4px}
+input[type=checkbox]{accent-color:var(--acc)}
+#bar .go{margin-left:auto}
+.v{position:relative;border-top:1px solid var(--line);padding:1.7rem 0 1.3rem}
+.num{position:absolute;right:0;top:1.5rem;font-family:"Adishila",serif;font-size:1.25rem}
+.mula{font-size:1.5rem;line-height:1.65;margin:0 2.4rem .9rem 0;font-weight:700}
+.tr{font-size:1.08rem;margin:0 0 .9rem}
+details{margin:.55rem 0}
+summary{cursor:pointer;color:var(--mut);font-size:.88rem}
+summary [lang=sa]{color:var(--fg);font-size:1.25em;margin-right:.35rem}
+dl{margin:.4rem 0 .8rem}
+dl div{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:1rem;padding:.2rem 0;border-bottom:1px solid var(--line)}
+dt{font-size:1.1rem!important}dd{margin:0;font-size:.92rem}
+.t{border-left:2px solid var(--c);padding-left:1rem}
+.D{--c:var(--d)}.A{--c:var(--a)}
+.t summary [lang=sa],.ref [lang=sa]{color:var(--c)}
+.t p{margin:.5rem 0}
+.t .sa{font-size:1.12rem;margin-top:1rem}
+.t .en{font-size:.95rem;color:color-mix(in srgb,var(--fg) 78%,var(--bg))}.t .en b{color:var(--fg)}
+.t .vs{padding-left:1.6rem}
+.ref{font-size:.88rem;color:var(--mut);margin:.5rem 0}
+.notes{font-size:.88rem;background:var(--soft);padding:.6rem 1rem;margin-top:1rem;border-radius:4px}
+.notes h3{font-size:.88rem;margin:0;font-weight:400;color:var(--mut)}.notes ul{margin:.2rem 0;padding-left:1.1rem}
+body.nosa .t .sa{display:none}
+.wip{background:var(--soft);padding:.6rem 1rem;border-radius:4px;font-size:.92rem;margin:1rem 0}
+.toc{list-style:none;padding:0}.toc li{border-top:1px solid var(--line);padding:.9rem 0;display:grid;grid-template-columns:2.2rem 1fr;gap:.4rem}
+.toc .n{font-family:"Adishila",serif;font-size:1.35rem;color:var(--mut)}.toc .ti [lang=sa]{font-size:1.4rem;font-weight:700;display:block}
+.toc p{margin:.15rem 0;color:var(--mut);font-size:.92rem}
+@media print{#bar,.nav{display:none}main{max-width:none;padding:0}.v{break-inside:auto}.mula,.tr{break-inside:avoid}}
+</style>
+</head>
+<body>
+<style>.sp{color:var(--acc);margin:0 2.4rem .5rem 0;font-size:.95rem}.sp [lang=sa]{font-size:1.3rem;margin-right:.35rem}</style><div id="bar"><form><label><input type="checkbox" name="g">Word by word</label><label class="go">Verse <input type="number" name="go" min="1" max="56"></label></form></div><main><nav class="nav"><a href="chidvilasa_29.html">‹ Previous</a><a href="index_chidvilasa.html">Contents</a><a href="chidvilasa_31.html">Next ›</a></nav><h1><span lang="sa">त्रिंशोऽध्यायः</span></h1><p class="sub">Chapter 30. Purī and Ujjayinī</p><article class="v" id="v1">
+<a class="num" href="#v1" title="Verse 1">१</a>
+<p class="mula" lang="sa">ततः श्रीशङ्कराचार्यदेशिकेश्वरभास्करः ।<br>श्रीशैलेशं नमस्कृत्य महोन्नतमहोदयम् ॥</p>
+<p class="tr">Then the revered Śaṅkarācārya, sun among the lords of teachers, bowed to the Lord of Śrīśaila, whose glory rises very high,</p>
+<details class="g"><summary><span lang="sa">पदार्थाः</span> Word by word</summary><dl><div><dt lang="sa">ततः</dt><dd>then</dd></div><div><dt lang="sa">श्री-शङ्कराचार्य-देशिक-ईश्वर-भास्करः</dt><dd>the revered Śaṅkarācārya, sun among the lords of teachers</dd></div><div><dt lang="sa">श्रीशैल-ईशम्</dt><dd>to the Lord of Śrīśaila</dd></div><div><dt lang="sa">नमस्कृत्य</dt><dd>having bowed</dd></div><div><dt lang="sa">महा-उन्नत-महोदयम्</dt><dd>whose glory rises very high</dd></div></dl></details>
+<div class="notes"><h3>Notes</h3><ul><li>In Mādhava it is at Śrīśaila that a Kāpālika asks Śaṅkara for his head (<a href="chapter_11.html#v1" title="Mādhava’s Śaṅkaradigvijaya">SD 11.1–29</a>). Cidvilāsa does not tell that story.</li></ul></div>
+</article>
+<article class="v" id="v2">
+<a class="num" href="#v2" title="Verse 2">२</a>
+<p class="mula" lang="sa">भ्रमराम्बां नमस्कृत्य पूजयित्वा च भक्तितः ।<br>क्रमेण मार्गे तीर्थानि क्षेत्राण्याश्चर्यभाञ्ज्यपि ॥</p>
+<p class="tr">bowed to Mother Bhramarā, and worshipped with devotion. On the way, one after another, the bathing places and the wonderful holy places,</p>
+<details class="g"><summary><span lang="sa">पदार्थाः</span> Word by word</summary><dl><div><dt lang="sa">भ्रमरा-अम्बाम्</dt><dd>to Mother Bhramarā</dd></div><div><dt lang="sa">नमस्कृत्य</dt><dd>having bowed</dd></div><div><dt lang="sa">पूजयित्वा</dt><dd>having worshipped</dd></div><div><dt lang="sa">च</dt><dd>and</dd></div><div><dt lang="sa">भक्तितः</dt><dd>with devotion</dd></div><div><dt lang="sa">क्रमेण</dt><dd>one after another</dd></div><div><dt lang="sa">मार्गे</dt><dd>on the way</dd></div><div><dt lang="sa">तीर्थानि</dt><dd>bathing places</dd></div><div><dt lang="sa">क्षेत्राणि</dt><dd>holy places</dd></div><div><dt lang="sa">आश्चर्य-भाञ्जि अपि</dt><dd>full of wonder</dd></div></dl></details>
+<div class="notes"><h3>Notes</h3><ul><li>Reading: <span lang="sa">विशेषतः</span> B, C, “specially”, for <span lang="sa">च भक्तितः</span>.</li></ul></div>
+</article>
+<article class="v" id="v3">
+<a class="num" href="#v3" title="Verse 3">३</a>
+<p class="mula" lang="sa">दर्शं दर्शं विशेषेण लिङ्गानि विविधान्यपि ।<br>नत्वा स्नात्वैष तीर्थेषु समभ्यर्च्याऽतिभक्तितः ॥</p>
+<p class="tr">and many liṅgas he looked at each in turn. He bowed, bathed in the holy waters, and worshipped with the greatest devotion</p>
+<details class="g"><summary><span lang="sa">पदार्थाः</span> Word by word</summary><dl><div><dt lang="sa">दर्शम् दर्शम्</dt><dd>looking again and again</dd></div><div><dt lang="sa">विशेषेण</dt><dd>specially</dd></div><div><dt lang="sa">लिङ्गानि</dt><dd>liṅgas</dd></div><div><dt lang="sa">विविधानि अपि</dt><dd>many</dd></div><div><dt lang="sa">नत्वा</dt><dd>having bowed</dd></div><div><dt lang="sa">स्नात्वा</dt><dd>having bathed</dd></div><div><dt lang="sa">एषः</dt><dd>he</dd></div><div><dt lang="sa">तीर्थेषु</dt><dd>in the holy waters</dd></div><div><dt lang="sa">समभ्यर्च्य</dt><dd>having worshipped</dd></div><div><dt lang="sa">अति-भक्तितः</dt><dd>with the greatest devotion</dd></div></dl></details>
+</article>
+<article class="v" id="v4">
+<a class="num" href="#v4" title="Verse 4">४</a>
+<p class="mula" lang="sa">ज्योगुलाम्बां महालक्ष्मीं बगलाम्बां महोज्ज्वलाम् ।<br>ज्वालामुखीनृसिंहेशं हंसकोटिसमप्रभम् ॥</p>
+<p class="tr">Mother Jyogulā, Mahālakṣmī, the greatly shining Mother Bagalā, and the Lord Narasiṃha of Jvālāmukhī, who glows like ten million suns.</p>
+<details class="g"><summary><span lang="sa">पदार्थाः</span> Word by word</summary><dl><div><dt lang="sa">ज्योगुला-अम्बाम्</dt><dd>Mother Jyogulā</dd></div><div><dt lang="sa">महालक्ष्मीम्</dt><dd>Mahālakṣmī</dd></div><div><dt lang="sa">बगला-अम्बाम्</dt><dd>Mother Bagalā</dd></div><div><dt lang="sa">महा-उज्ज्वलाम्</dt><dd>greatly shining</dd></div><div><dt lang="sa">ज्वालामुखी-नृसिंह-ईशम्</dt><dd>the Lord Narasiṃha of Jvālāmukhī</dd></div><div><dt lang="sa">हंस-कोटि-सम-प्रभम्</dt><dd>who glows like ten million suns</dd></div></dl></details>
+<div class="notes"><h3>Notes</h3><ul><li>Jyogulā is the goddess Jogulāmbā of Ālampur, and Mahālakṣmī probably the goddess of Kolhāpur.</li></ul></div>
+</article>
+<article class="v" id="v5">
+<a class="num" href="#v5" title="Verse 5">५</a>
+<p class="mula" lang="sa">पाण्डुरङ्गेशमासाद्य तत्र स्थित्वा दिनत्रयम् ।<br>तत्रत्यानग्रजान् कृत्वा शुद्धाद्वैतपरायणान् ॥</p>
+<p class="tr">He came to the Lord Pāṇḍuraṅga, stayed there three days, and turned the brahmins of the place to pure non-duality.</p>
+<details class="g"><summary><span lang="sa">पदार्थाः</span> Word by word</summary><dl><div><dt lang="sa">पाण्डुरङ्ग-ईशम्</dt><dd>to the Lord Pāṇḍuraṅga</dd></div><div><dt lang="sa">आसाद्य</dt><dd>having come</dd></div><div><dt lang="sa">तत्र</dt><dd>there</dd></div><div><dt lang="sa">स्थित्वा</dt><dd>having stayed</dd></div><div><dt lang="sa">दिन-त्रयम्</dt><dd>three days</dd></div><div><dt lang="sa">तत्रत्यान्</dt><dd>of that place</dd></div><div><dt lang="sa">अग्रजान्</dt><dd>the brahmins</dd></div><div><dt lang="sa">कृत्वा</dt><dd>having made</dd></div><div><dt lang="sa">शुद्ध-अद्वैत-परायणान्</dt><dd>devoted to pure non-duality</dd></div></dl></details>
+<div class="notes"><h3>Notes</h3><ul><li>Pāṇḍuraṅga is Viṭṭhala of Paṇḍharpur.</li></ul></div>
+</article>
+<article class="v" id="v6">
+<a class="num" href="#v6" title="Verse 6">६</a>
+<p class="mula" lang="sa">जगन्नाथमथ प्राप दीनानाथान् सनाथयन् ।<br>साक्षाद्विसृज्य वैकुण्ठं यत्रैवोत्कण्ठते हरिः ॥</p>
+<p class="tr">Then he reached Jagannātha, giving a protector to the wretched who had none. It is there that Hari longs to be, having left Vaikuṇṭha itself.</p>
+<details class="g"><summary><span lang="sa">पदार्थाः</span> Word by word</summary><dl><div><dt lang="sa">जगन्नाथम्</dt><dd>Jagannātha, at Purī</dd></div><div><dt lang="sa">अथ</dt><dd>then</dd></div><div><dt lang="sa">प्राप</dt><dd>reached</dd></div><div><dt lang="sa">दीन-अनाथान्</dt><dd>the wretched who had no protector</dd></div><div><dt lang="sa">सनाथयन्</dt><dd>giving a protector to</dd></div><div><dt lang="sa">साक्षात्</dt><dd>itself</dd></div><div><dt lang="sa">विसृज्य</dt><dd>having left</dd></div><div><dt lang="sa">वैकुण्ठम्</dt><dd>Vaikuṇṭha</dd></div><div><dt lang="sa">यत्र एव</dt><dd>just where</dd></div><div><dt lang="sa">उत्कण्ठते</dt><dd>longs to be</dd></div><div><dt lang="sa">हरिः</dt><dd>Hari</dd></div></dl></details>
+</article>
+<article class="v" id="v7">
+<a class="num" href="#v7" title="Verse 7">७</a>
+<p class="mula" lang="sa">महोदधिर्यत्र तीर्थं जगन्नाथपुरो भुवि ।<br>द्वारकावासिनो विष्णोस्तनुरद्यापि वर्तते ॥</p>
+<p class="tr">There the great ocean is the bathing place: the city of Jagannātha on the earth, where the body of Viṣṇu who lived at Dvārakā is to this day.</p>
+<details class="g"><summary><span lang="sa">पदार्थाः</span> Word by word</summary><dl><div><dt lang="sa">महा-उदधिः</dt><dd>the great ocean</dd></div><div><dt lang="sa">यत्र</dt><dd>where</dd></div><div><dt lang="sa">तीर्थम्</dt><dd>the bathing place</dd></div><div><dt lang="sa">जगन्नाथ-पुरः</dt><dd>the city of Jagannātha</dd></div><div><dt lang="sa">भुवि</dt><dd>on the earth</dd></div><div><dt lang="sa">द्वारका-वासिनः</dt><dd>who lived at Dvārakā</dd></div><div><dt lang="sa">विष्णोः</dt><dd>of Viṣṇu</dd></div><div><dt lang="sa">तनुः</dt><dd>the body</dd></div><div><dt lang="sa">अद्य अपि</dt><dd>to this day</dd></div><div><dt lang="sa">वर्तते</dt><dd>is</dd></div></dl></details>
+<div class="notes"><h3>Notes</h3><ul><li>By the story of the place, what was left of Kṛṣṇa’s body drifted to Purī and is kept inside the image.</li></ul></div>
+</article>
+<article class="v" id="v8">
+<a class="num" href="#v8" title="Verse 8">८</a>
+<p class="mula" lang="sa">अवाप्य क्षेत्रराजं तमवलोक्य समन्ततः ।<br>चारुतां वीक्ष्य तस्यास्य क्षेत्रस्य गुरुपुङ्गवः ॥</p>
+<p class="tr">The great teacher came to that king of holy places, looked at it on every side, and saw how lovely it was.</p>
+<details class="g"><summary><span lang="sa">पदार्थाः</span> Word by word</summary><dl><div><dt lang="sa">अवाप्य</dt><dd>having reached</dd></div><div><dt lang="sa">क्षेत्र-राजम्</dt><dd>king of holy places</dd></div><div><dt lang="sa">तम्</dt><dd>that</dd></div><div><dt lang="sa">अवलोक्य</dt><dd>having looked at</dd></div><div><dt lang="sa">समन्ततः</dt><dd>on every side</dd></div><div><dt lang="sa">चारुताम्</dt><dd>the loveliness</dd></div><div><dt lang="sa">वीक्ष्य</dt><dd>having seen</dd></div><div><dt lang="sa">तस्य अस्य</dt><dd>of that</dd></div><div><dt lang="sa">क्षेत्रस्य</dt><dd>holy place</dd></div><div><dt lang="sa">गुरु-पुङ्गवः</dt><dd>the great teacher</dd></div></dl></details>
+</article>
+<article class="v" id="v9">
+<a class="num" href="#v9" title="Verse 9">९</a>
+<p class="mula" lang="sa">दिनानि कानिचित्तत्र निवासमकरोन्मुदा ।<br>स्नात्वा महोदधौ प्रातर्जगन्नाथं प्रपूजयन् ॥</p>
+<p class="tr">For some days he gladly made his home there. At morning he bathed in the great ocean and worshipped Jagannātha,</p>
+<details class="g"><summary><span lang="sa">पदार्थाः</span> Word by word</summary><dl><div><dt lang="sa">दिनानि</dt><dd>days</dd></div><div><dt lang="sa">कानिचित्</dt><dd>some</dd></div><div><dt lang="sa">तत्र</dt><dd>there</dd></div><div><dt lang="sa">निवासम्</dt><dd>a home</dd></div><div><dt lang="sa">अकरोत्</dt><dd>made</dd></div><div><dt lang="sa">मुदा</dt><dd>gladly</dd></div><div><dt lang="sa">स्नात्वा</dt><dd>having bathed</dd></div><div><dt lang="sa">महा-उदधौ</dt><dd>in the great ocean</dd></div><div><dt lang="sa">प्रातः</dt><dd>at morning</dd></div><div><dt lang="sa">जगन्नाथम्</dt><dd>Jagannātha</dd></div><div><dt lang="sa">प्रपूजयन्</dt><dd>worshipping</dd></div></dl></details>
+</article>
+<article class="v" id="v10">
+<a class="num" href="#v10" title="Verse 10">१०</a>
+<p class="mula" lang="sa">खण्डयन् विमतान्येष मण्डलानि विपश्चिताम् ।<br>ऐन्द्र्यां ककुभि तत्रैकं भोगवर्धननामकम् ॥</p>
+<p class="tr">and he broke false creeds and whole circles of learned men. There, in Indra’s quarter, the east, close by Jagannātha,</p>
+<details class="g"><summary><span lang="sa">पदार्थाः</span> Word by word</summary><dl><div><dt lang="sa">खण्डयन्</dt><dd>breaking</dd></div><div><dt lang="sa">विमतानि</dt><dd>false creeds</dd></div><div><dt lang="sa">एषः</dt><dd>he</dd></div><div><dt lang="sa">मण्डलानि</dt><dd>circles</dd></div><div><dt lang="sa">विपश्चिताम्</dt><dd>of learned men</dd></div><div><dt lang="sa">ऐन्द्र्याम्</dt><dd>Indra’s, eastern</dd></div><div><dt lang="sa">ककुभि</dt><dd>in the quarter</dd></div><div><dt lang="sa">तत्र</dt><dd>there</dd></div><div><dt lang="sa">एकम्</dt><dd>one</dd></div><div><dt lang="sa">भोगवर्धन-नामकम्</dt><dd>named Bhogavardhana</dd></div></dl></details>
+</article>
+<article class="v" id="v11">
+<a class="num" href="#v11" title="Verse 11">११</a>
+<p class="mula" lang="sa">जगन्नाथस्य चाऽभ्यर्णे मठमेकमचीक्लृपत् ।<br>पद्मपादाचार्यवर्यं तन्मठाधीशमाचरत् ॥</p>
+<p class="tr">he founded a <i>maṭha</i> named Bhogavardhana, and made the excellent Padmapādācārya the head of that <i>maṭha</i>.</p>
+<details class="g"><summary><span lang="sa">पदार्थाः</span> Word by word</summary><dl><div><dt lang="sa">जगन्नाथस्य</dt><dd>of Jagannātha</dd></div><div><dt lang="sa">च</dt><dd>and</dd></div><div><dt lang="sa">अभ्यर्णे</dt><dd>close by</dd></div><div><dt lang="sa">मठम्</dt><dd><i>maṭha</i></dd></div><div><dt lang="sa">एकम्</dt><dd>one</dd></div><div><dt lang="sa">अचीक्लृपत्</dt><dd>founded</dd></div><div><dt lang="sa">पद्मपाद-आचार्य-वर्यम्</dt><dd>the excellent Padmapādācārya</dd></div><div><dt lang="sa">तत्-मठ-अधीशम्</dt><dd>head of that <i>maṭha</i></dd></div><div><dt lang="sa">आचरत्</dt><dd>made</dd></div></dl></details>
+<div class="notes"><h3>Notes</h3><ul><li>Today the <i>maṭha</i> at Purī is called Govardhana.</li></ul></div>
+</article>
+<article class="v" id="v12">
+<a class="num" href="#v12" title="Verse 12">१२</a>
+<p class="mula" lang="sa">निर्जगाम ततो वेगाज्जगन्नाथाज्ञया पुरात् ।<br>अनुयातौ गुरोरस्य हस्तामलकतोटकौ ॥</p>
+<p class="tr">By Jagannātha’s leave he went quickly on from the city. Two followed their teacher, Hastāmalaka and Toṭaka,</p>
+<details class="g"><summary><span lang="sa">पदार्थाः</span> Word by word</summary><dl><div><dt lang="sa">निर्जगाम</dt><dd>went out</dd></div><div><dt lang="sa">ततः</dt><dd>then</dd></div><div><dt lang="sa">वेगात्</dt><dd>quickly</dd></div><div><dt lang="sa">जगन्नाथ-आज्ञया</dt><dd>by Jagannātha’s leave</dd></div><div><dt lang="sa">पुरात्</dt><dd>from the city</dd></div><div><dt lang="sa">अनुयातौ</dt><dd>two followed</dd></div><div><dt lang="sa">गुरोः</dt><dd>the teacher</dd></div><div><dt lang="sa">अस्य</dt><dd>this</dd></div><div><dt lang="sa">हस्तामलक-तोटकौ</dt><dd>Hastāmalaka and Toṭaka</dd></div></dl></details>
+<div class="notes"><h3>Notes</h3><ul><li>Sureśvara had been left at Śṛṅgerī (chapter 24), and Padmapāda at Purī.</li></ul></div>
+</article>
+<article class="v" id="v13">
+<a class="num" href="#v13" title="Verse 13">१३</a>
+<p class="mula" lang="sa">पुष्पवत्सदृशावेतौ चामरायत्तहस्तकौ ।<br>नदयन् शास्त्रसंलापैर्बहुभिः परितो वृतः ॥</p>
+<p class="tr">the pair of them like sun and moon, with fly-whisks in their hands. With many men about him, making the way ring with talk of the sciences,</p>
+<details class="g"><summary><span lang="sa">पदार्थाः</span> Word by word</summary><dl><div><dt lang="sa">पुष्पवत्-सदृशौ</dt><dd>like the sun and moon</dd></div><div><dt lang="sa">एतौ</dt><dd>these two</dd></div><div><dt lang="sa">चामर-आयत्त-हस्तकौ</dt><dd>with fly-whisks in their hands</dd></div><div><dt lang="sa">नदयन्</dt><dd>making ring</dd></div><div><dt lang="sa">शास्त्र-संलापैः</dt><dd>with talk of the sciences</dd></div><div><dt lang="sa">बहुभिः</dt><dd>by many</dd></div><div><dt lang="sa">परितः</dt><dd>around</dd></div><div><dt lang="sa">वृतः</dt><dd>surrounded</dd></div></dl></details>
+</article>
+<article class="v" id="v14">
+<a class="num" href="#v14" title="Verse 14">१४</a>
+<p class="mula" lang="sa">उज्जयिन्यभिधं क्षेत्रं क्रमेणाऽप स देशिकः ।<br>चिच्छक्त्या भासते यत्र महाकालेश्वरः स्वयम् ॥</p>
+<p class="tr">the teacher came by stages to the holy place called Ujjayinī. There Mahākāleśvara himself shines with the Power that is consciousness;</p>
+<details class="g"><summary><span lang="sa">पदार्थाः</span> Word by word</summary><dl><div><dt lang="sa">उज्जयिनी-अभिधम्</dt><dd>called Ujjayinī</dd></div><div><dt lang="sa">क्षेत्रम्</dt><dd>the holy place</dd></div><div><dt lang="sa">क्रमेण</dt><dd>by stages</dd></div><div><dt lang="sa">आप</dt><dd>reached</dd></div><div><dt lang="sa">सः</dt><dd>that</dd></div><div><dt lang="sa">देशिकः</dt><dd>teacher</dd></div><div><dt lang="sa">चित्-शक्त्या</dt><dd>with the Power that is consciousness</dd></div><div><dt lang="sa">भासते</dt><dd>shines</dd></div><div><dt lang="sa">यत्र</dt><dd>where</dd></div><div><dt lang="sa">महाकाल-ईश्वरः</dt><dd>Mahākāleśvara</dd></div><div><dt lang="sa">स्वयम्</dt><dd>himself</dd></div></dl></details>
+</article>
+<article class="v" id="v15">
+<a class="num" href="#v15" title="Verse 15">१५</a>
+<p class="mula" lang="sa">स्कन्दन् दैत्यजनान् स्कन्दो दिविषद्वाहिनीपतिः ।<br>महाचण्डी करालास्या दैत्यदावदवानलः ॥</p>
+<p class="tr">and there are Skanda, who leaps on the demon folk, the lord of the army of the gods, and Mahācaṇḍī of the gaping mouth, a forest fire to the forest of demons.</p>
+<details class="g"><summary><span lang="sa">पदार्थाः</span> Word by word</summary><dl><div><dt lang="sa">स्कन्दन्</dt><dd>leaping on</dd></div><div><dt lang="sa">दैत्य-जनान्</dt><dd>the demon folk</dd></div><div><dt lang="sa">स्कन्दः</dt><dd>Skanda</dd></div><div><dt lang="sa">दिवि-षद्-वाहिनी-पतिः</dt><dd>lord of the army of the gods</dd></div><div><dt lang="sa">महाचण्डी</dt><dd>Mahācaṇḍī</dd></div><div><dt lang="sa">कराल-आस्या</dt><dd>of the gaping mouth</dd></div><div><dt lang="sa">दैत्य-दाव-दव-अनलः</dt><dd>a forest fire to the forest of demons</dd></div></dl></details>
+<div class="notes"><h3>Notes</h3><ul><li>The edition prints <span lang="sa">स्कन्दौ दैत्यजनां स्कन्दो</span>, which does not construe. It is corrected here to <span lang="sa">स्कन्दन् दैत्यजनान्</span>.</li></ul></div>
+</article>
+<article class="v" id="v16">
+<a class="num" href="#v16" title="Verse 16">१६</a>
+<p class="mula" lang="sa">निवासमकरोत्प्रीत्या श्रीमत्कालेशपार्श्वतः ।<br>महाकालेशमाराध्य सम्पूज्याऽथ षडाननम् ॥</p>
+<p class="tr">He gladly made his home at the side of the glorious Lord Kāla. He worshipped the Lord Mahākāla, then the six-faced,</p>
+<details class="g"><summary><span lang="sa">पदार्थाः</span> Word by word</summary><dl><div><dt lang="sa">निवासम्</dt><dd>a home</dd></div><div><dt lang="sa">अकरोत्</dt><dd>made</dd></div><div><dt lang="sa">प्रीत्या</dt><dd>gladly</dd></div><div><dt lang="sa">श्रीमत्-काल-ईश-पार्श्वतः</dt><dd>at the side of the glorious Lord Kāla</dd></div><div><dt lang="sa">महाकाल-ईशम्</dt><dd>the Lord Mahākāla</dd></div><div><dt lang="sa">आराध्य</dt><dd>having worshipped</dd></div><div><dt lang="sa">सम्पूज्य</dt><dd>having honoured</dd></div><div><dt lang="sa">अथ</dt><dd>then</dd></div><div><dt lang="sa">षट्-आननम्</dt><dd>the six-faced</dd></div></dl></details>
+</article>
+<article class="v" id="v17">
+<a class="num" href="#v17" title="Verse 17">१७</a>
+<p class="mula" lang="sa">महाचण्डीं भगवतीं परिपूज्याऽतिभक्तितः ।<br>अनीनयद्दिनान्येषः कानिचित्प्रणयान्वितः ॥</p>
+<p class="tr">and with the greatest devotion the blessed Mahācaṇḍī, and passed some days there, full of love.</p>
+<details class="g"><summary><span lang="sa">पदार्थाः</span> Word by word</summary><dl><div><dt lang="sa">महाचण्डीम्</dt><dd>Mahācaṇḍī</dd></div><div><dt lang="sa">भगवतीम्</dt><dd>the blessed</dd></div><div><dt lang="sa">परिपूज्य</dt><dd>having worshipped</dd></div><div><dt lang="sa">अति-भक्तितः</dt><dd>with the greatest devotion</dd></div><div><dt lang="sa">अनीनयत्</dt><dd>passed</dd></div><div><dt lang="sa">दिनानि</dt><dd>days</dd></div><div><dt lang="sa">एषः</dt><dd>he</dd></div><div><dt lang="sa">कानिचित्</dt><dd>some</dd></div><div><dt lang="sa">प्रणय-अन्वितः</dt><dd>full of love</dd></div></dl></details>
+</article>
+<article class="v" id="v18">
+<a class="num" href="#v18" title="Verse 18">१८</a>
+<p class="mula" lang="sa">आश्राव्य देशिकेन्द्रं तं दुर्मतारण्यपावकम् ।<br>शाक्तमार्गरता विप्राः सर्वशास्त्रविशारदाः ॥</p>
+<p class="tr">Hearing of the lord of teachers, a fire to the forest of false creeds, brahmins who delighted in the way of Śakti, skilled in all the sciences,</p>
+<details class="g"><summary><span lang="sa">पदार्थाः</span> Word by word</summary><dl><div><dt lang="sa">आश्राव्य</dt><dd>having heard of</dd></div><div><dt lang="sa">देशिक-इन्द्रम्</dt><dd>the lord of teachers</dd></div><div><dt lang="sa">तम्</dt><dd>that</dd></div><div><dt lang="sa">दुर्-मत-अरण्य-पावकम्</dt><dd>a fire to the forest of false creeds</dd></div><div><dt lang="sa">शाक्त-मार्ग-रताः</dt><dd>who delighted in the way of Śakti</dd></div><div><dt lang="sa">विप्राः</dt><dd>brahmins</dd></div><div><dt lang="sa">सर्व-शास्त्र-विशारदाः</dt><dd>skilled in all the sciences</dd></div></dl></details>
+<div class="notes"><h3>Notes</h3><ul><li><a href="chapter_15.html#v1" title="Mādhava’s Śaṅkaradigvijaya">SD 15.1–3</a> has a short dispute with Śāktas of a coarser kind, near Rāma’s Bridge.</li></ul></div>
+</article>
+<article class="v" id="v19">
+<a class="num" href="#v19" title="Verse 19">१९</a>
+<p class="mula" lang="sa">रक्तचन्दनलिप्ताङ्गाः फाले कुङ्कुमचर्चिताः ।<br>दधतो रक्तवासांसि पादुकाबद्धबाहुकाः ॥</p>
+<p class="tr">their limbs smeared with red sandal, their foreheads marked with saffron powder, wearing red robes, with sandals tied to their arms,</p>
+<details class="g"><summary><span lang="sa">पदार्थाः</span> Word by word</summary><dl><div><dt lang="sa">रक्त-चन्दन-लिप्त-अङ्गाः</dt><dd>their limbs smeared with red sandal</dd></div><div><dt lang="sa">फाले</dt><dd>on the forehead</dd></div><div><dt lang="sa">कुङ्कुम-चर्चिताः</dt><dd>marked with saffron powder</dd></div><div><dt lang="sa">दधतः</dt><dd>wearing</dd></div><div><dt lang="sa">रक्त-वासांसि</dt><dd>red robes</dd></div><div><dt lang="sa">पादुका-बद्ध-बाहुकाः</dt><dd>with sandals tied to their arms</dd></div></dl></details>
+<div class="notes"><h3>Notes</h3><ul><li>The sandals are those of the Goddess, worn as a small emblem.</li></ul></div>
+</article>
+<article class="v" id="v20">
+<a class="num" href="#v20" title="Verse 20">२०</a>
+<p class="mula" lang="sa">आजग्मुर्देशिकाधीशमालोकयितुमुत्सुकाः ।<br>नमस्कृत्य द्विजास्ते तु शङ्कराचार्यपादयोः ॥</p>
+<p class="tr">came, eager to see the supreme lord of teachers. Those twice-born men bowed at Śaṅkarācārya’s feet,</p>
+<details class="g"><summary><span lang="sa">पदार्थाः</span> Word by word</summary><dl><div><dt lang="sa">आजग्मुः</dt><dd>came</dd></div><div><dt lang="sa">देशिक-अधीशम्</dt><dd>the supreme lord of teachers</dd></div><div><dt lang="sa">आलोकयितुम्</dt><dd>to see</dd></div><div><dt lang="sa">उत्सुकाः</dt><dd>eager</dd></div><div><dt lang="sa">नमस्कृत्य</dt><dd>having bowed</dd></div><div><dt lang="sa">द्विजाः</dt><dd>twice-born men</dd></div><div><dt lang="sa">ते</dt><dd>those</dd></div><div><dt lang="sa">तु</dt><dd>and</dd></div><div><dt lang="sa">शङ्कराचार्य-पादयोः</dt><dd>at Śaṅkarācārya’s feet</dd></div></dl></details>
+</article>
+<article class="v" id="v21">
+<a class="num" href="#v21" title="Verse 21">२१</a>
+<p class="mula" lang="sa">उपविष्टाः सदः कृत्वा वाङ्मुखं कर्तुमुद्यताः ।<br>सर्वविच्छङ्कराचार्यदेशिकस्तानलोकत ॥</p>
+<p class="tr">sat down and formed an assembly, and were ready to open the talk. The all-knowing teacher Śaṅkarācārya looked at them,</p>
+<details class="g"><summary><span lang="sa">पदार्थाः</span> Word by word</summary><dl><div><dt lang="sa">उपविष्टाः</dt><dd>sat down</dd></div><div><dt lang="sa">सदः</dt><dd>an assembly</dd></div><div><dt lang="sa">कृत्वा</dt><dd>having formed</dd></div><div><dt lang="sa">वाक्-मुखम्</dt><dd>the opening of talk</dd></div><div><dt lang="sa">कर्तुम्</dt><dd>to make</dd></div><div><dt lang="sa">उद्यताः</dt><dd>ready</dd></div><div><dt lang="sa">सर्व-वित्</dt><dd>all-knowing</dd></div><div><dt lang="sa">शङ्कराचार्य-देशिकः</dt><dd>the teacher Śaṅkarācārya</dd></div><div><dt lang="sa">तान्</dt><dd>at them</dd></div><div><dt lang="sa">अलोकत</dt><dd>looked</dd></div></dl></details>
+</article>
+<article class="v" id="v22">
+<a class="num" href="#v22" title="Verse 22">२२</a>
+<p class="mula" lang="sa">पप्रच्छ राजसेनैव निर्मतानिव तानसौ ।<br>फाले त्रिपुण्ड्रं सन्त्यज्य कुङ्कुमं ध्रियते कथम् ॥</p>
+<p class="tr">and questioned them with some heat, as men without a creed: “How is it that you have given up the three lines of ash on the forehead, and wear saffron powder?</p>
+<details class="g"><summary><span lang="sa">पदार्थाः</span> Word by word</summary><dl><div><dt lang="sa">पप्रच्छ</dt><dd>questioned</dd></div><div><dt lang="sa">राजसेन एव</dt><dd>with some heat</dd></div><div><dt lang="sa">निर्-मतान् इव</dt><dd>as though without a creed</dd></div><div><dt lang="sa">तान्</dt><dd>them</dd></div><div><dt lang="sa">असौ</dt><dd>he</dd></div><div><dt lang="sa">फाले</dt><dd>on the forehead</dd></div><div><dt lang="sa">त्रि-पुण्ड्रम्</dt><dd>the three lines of ash</dd></div><div><dt lang="sa">सन्त्यज्य</dt><dd>having given up</dd></div><div><dt lang="sa">कुङ्कुमम्</dt><dd>saffron powder</dd></div><div><dt lang="sa">ध्रियते</dt><dd>is worn</dd></div><div><dt lang="sa">कथम्</dt><dd>how</dd></div></dl></details>
+</article>
+<article class="v" id="v23">
+<a class="num" href="#v23" title="Verse 23">२३</a>
+<p class="mula" lang="sa">शुचिवासः समुत्सृज्य धृतं रक्ताम्बरं कुतः ।<br>निषिद्धानि प्रसूनानि धर्तुं किमुचितानि वः ॥</p>
+<p class="tr">“Why have you thrown off the pure white robe and put on a red one? Are forbidden flowers fit for you to wear?</p>
+<details class="g"><summary><span lang="sa">पदार्थाः</span> Word by word</summary><dl><div><dt lang="sa">शुचि-वासः</dt><dd>the pure white robe</dd></div><div><dt lang="sa">समुत्सृज्य</dt><dd>having thrown off</dd></div><div><dt lang="sa">धृतम्</dt><dd>put on</dd></div><div><dt lang="sa">रक्त-अम्बरम्</dt><dd>a red robe</dd></div><div><dt lang="sa">कुतः</dt><dd>why</dd></div><div><dt lang="sa">निषिद्धानि</dt><dd>forbidden</dd></div><div><dt lang="sa">प्रसूनानि</dt><dd>flowers</dd></div><div><dt lang="sa">धर्तुम्</dt><dd>to wear</dd></div><div><dt lang="sa">किम्</dt><dd>are they</dd></div><div><dt lang="sa">उचितानि</dt><dd>fit</dd></div><div><dt lang="sa">वः</dt><dd>for you</dd></div></dl></details>
+</article>
+<article class="v" id="v24">
+<a class="num" href="#v24" title="Verse 24">२४</a>
+<p class="mula" lang="sa">दुष्कर्मणां हि संसर्गो युष्माकं पापहेतवे ।<br>इत्युक्ते देशिकेन्द्रेऽस्मिन् शाक्तमार्गसमुद्धताः ॥</p>
+<p class="tr">“Contact with bad works is a cause of sin for you.” When the lord of teachers had said this, those men, haughty with the way of Śakti, [answered]:</p>
+<details class="g"><summary><span lang="sa">पदार्थाः</span> Word by word</summary><dl><div><dt lang="sa">दुष्-कर्मणाम्</dt><dd>with bad works</dd></div><div><dt lang="sa">हि</dt><dd>for</dd></div><div><dt lang="sa">संसर्गः</dt><dd>contact</dd></div><div><dt lang="sa">युष्माकम्</dt><dd>for you</dd></div><div><dt lang="sa">पाप-हेतवे</dt><dd>a cause of sin</dd></div><div><dt lang="sa">इति</dt><dd>thus</dd></div><div><dt lang="sa">उक्ते</dt><dd>when had said</dd></div><div><dt lang="sa">देशिक-इन्द्रे</dt><dd>the lord of teachers</dd></div><div><dt lang="sa">अस्मिन्</dt><dd>this</dd></div><div><dt lang="sa">शाक्त-मार्ग-समुद्धताः</dt><dd>haughty with the way of Śakti</dd></div></dl></details>
+</article>
+<article class="v" id="v25">
+<a class="num" href="#v25" title="Verse 25">२५</a>
+<p class="mula" lang="sa">किं यतिन् कथयस्यद्य मन्मताज्ञानतो हि तत् ।<br>अस्मन्मतरहस्यं तु दुरूहं दैवतैरपि ॥</p>
+<p class="tr">“What is this that you say now, ascetic? It comes of not knowing our creed. The secret of our creed is hard even for the gods to grasp.</p>
+<details class="g"><summary><span lang="sa">पदार्थाः</span> Word by word</summary><dl><div><dt lang="sa">किम्</dt><dd>what</dd></div><div><dt lang="sa">यतिन्</dt><dd>O ascetic</dd></div><div><dt lang="sa">कथयसि</dt><dd>do you say</dd></div><div><dt lang="sa">अद्य</dt><dd>now</dd></div><div><dt lang="sa">मत्-मत-अज्ञानतः</dt><dd>from not knowing my creed</dd></div><div><dt lang="sa">हि</dt><dd>for</dd></div><div><dt lang="sa">तत्</dt><dd>that</dd></div><div><dt lang="sa">अस्मत्-मत-रहस्यम्</dt><dd>the secret of our creed</dd></div><div><dt lang="sa">तु</dt><dd>but</dd></div><div><dt lang="sa">दुर्-ऊहम्</dt><dd>hard to grasp</dd></div><div><dt lang="sa">दैवतैः अपि</dt><dd>even for the gods</dd></div></dl></details>
+</article>
+<article class="v" id="v26">
+<a class="num" href="#v26" title="Verse 26">२६</a>
+<p class="mula" lang="sa">शृणुत त्वं बोधयामः समाहितमना भव ।<br>साक्षाद्भगवतीयुक्ता शम्भोः शक्तिः परा ननु ॥</p>
+<p class="tr">“Listen; we shall teach you. Collect your mind. The supreme Power of Śambhu is the blessed Goddess herself, joined [with him].</p>
+<details class="g"><summary><span lang="sa">पदार्थाः</span> Word by word</summary><dl><div><dt lang="sa">शृणुत</dt><dd>listen</dd></div><div><dt lang="sa">त्वम्</dt><dd>you</dd></div><div><dt lang="sa">बोधयामः</dt><dd>we teach</dd></div><div><dt lang="sa">समाहित-मनाः</dt><dd>with collected mind</dd></div><div><dt lang="sa">भव</dt><dd>be</dd></div><div><dt lang="sa">साक्षात्</dt><dd>herself</dd></div><div><dt lang="sa">भगवती-युक्ता</dt><dd>the blessed Goddess, joined</dd></div><div><dt lang="sa">शम्भोः</dt><dd>of Śambhu</dd></div><div><dt lang="sa">शक्तिः</dt><dd>Power</dd></div><div><dt lang="sa">परा</dt><dd>supreme</dd></div><div><dt lang="sa">ननु</dt><dd>surely</dd></div></dl></details>
+<div class="notes"><h3>Notes</h3><ul><li>Reading: <span lang="sa">साक्षाद्भगवती शक्तिः शम्भोर्युक्ता</span> B, C, “the blessed Goddess herself is the Power, joined with Śambhu”. The verb <span lang="sa">शृणुत</span> is plural, though one man is spoken to.</li></ul></div>
+</article>
+<article class="v" id="v27">
+<a class="num" href="#v27" title="Verse 27">२७</a>
+<p class="mula" lang="sa">कारणं जगतामेषा गुणातीतस्वरूपिणी ।<br>तच्छक्त्या वशतः सृष्टं महत्तत्त्वमशेषतः ॥</p>
+<p class="tr">“She is the cause of the worlds, and her own form is beyond the strands. It is by the force of her power that the great principle was wholly made.</p>
+<details class="g"><summary><span lang="sa">पदार्थाः</span> Word by word</summary><dl><div><dt lang="sa">कारणम्</dt><dd>the cause</dd></div><div><dt lang="sa">जगताम्</dt><dd>of the worlds</dd></div><div><dt lang="sa">एषा</dt><dd>she</dd></div><div><dt lang="sa">गुण-अतीत-स्वरूपिणी</dt><dd>whose own form is beyond the strands</dd></div><div><dt lang="sa">तत्-शक्त्याः</dt><dd>of her power</dd></div><div><dt lang="sa">वशतः</dt><dd>by the force</dd></div><div><dt lang="sa">सृष्टम्</dt><dd>was made</dd></div><div><dt lang="sa">महत्-तत्त्वम्</dt><dd>the great principle</dd></div><div><dt lang="sa">अशेषतः</dt><dd>wholly</dd></div></dl></details>
+<div class="notes"><h3>Notes</h3><ul><li>The “great principle” (<i>mahat</i>) is the first thing to come out of Nature, the cosmic understanding.</li></ul></div>
+</article>
+<article class="v" id="v28">
+<a class="num" href="#v28" title="Verse 28">२८</a>
+<p class="mula" lang="sa">तद्द्वारा ब्रह्मविष्ण्वादिमूर्तित्रयसमुद्भवः ।<br>शक्तित्रयसमुत्पत्तिस्तस्या एवेति विद्ध्यहो ॥</p>
+<p class="tr">“Through that arose the three forms, Brahmā, Viṣṇu and the third; and the arising of the three powers too, know, ah, is from her alone.</p>
+<details class="g"><summary><span lang="sa">पदार्थाः</span> Word by word</summary><dl><div><dt lang="sa">तत्-द्वारा</dt><dd>through that</dd></div><div><dt lang="sa">ब्रह्म-विष्णु-आदि-मूर्ति-त्रय-समुद्भवः</dt><dd>the arising of the three forms, Brahmā, Viṣṇu and the other</dd></div><div><dt lang="sa">शक्ति-त्रय-समुत्पत्तिः</dt><dd>the arising of the three powers</dd></div><div><dt lang="sa">तस्याः एव</dt><dd>from her alone</dd></div><div><dt lang="sa">इति</dt><dd>thus</dd></div><div><dt lang="sa">विद्धि</dt><dd>know</dd></div><div><dt lang="sa">अहो</dt><dd>ah</dd></div></dl></details>
+<div class="notes"><h3>Notes</h3><ul><li>The three powers are those of will, knowledge and action.</li></ul></div>
+</article>
+<article class="v" id="v29">
+<a class="num" href="#v29" title="Verse 29">२९</a>
+<p class="mula" lang="sa">वाङ्मनोवृत्तिदूरा या भवान्येवाऽपराकृतिः ।<br>अतस्तत्पादपद्मस्य सेवा मुक्तिप्रदायिनी ॥</p>
+<p class="tr">“She is far beyond the movements of speech and mind; Bhavānī is another form of her. So service of her lotus feet gives liberation.</p>
+<details class="g"><summary><span lang="sa">पदार्थाः</span> Word by word</summary><dl><div><dt lang="sa">वाक्-मनः-वृत्ति-दूरा</dt><dd>far beyond the movements of speech and mind</dd></div><div><dt lang="sa">या</dt><dd>who</dd></div><div><dt lang="sa">भवानी एव</dt><dd>Bhavānī</dd></div><div><dt lang="sa">अपर-आकृतिः</dt><dd>another form</dd></div><div><dt lang="sa">अतः</dt><dd>so</dd></div><div><dt lang="sa">तत्-पाद-पद्मस्य</dt><dd>of her lotus feet</dd></div><div><dt lang="sa">सेवा</dt><dd>service</dd></div><div><dt lang="sa">मुक्ति-प्रदायिनी</dt><dd>gives liberation</dd></div></dl></details>
+</article>
+<article class="v" id="v30">
+<a class="num" href="#v30" title="Verse 30">३०</a>
+<p class="mula" lang="sa">कुङ्कुमादीनि चिह्नानि तस्याः प्रीत्यैव दध्महे ।<br>अतस्तत्पादुका बाहौ कण्ठेऽपि ध्रियते सदा ॥</p>
+<p class="tr">“We wear the marks, saffron powder and the rest, only to please her. That is why her sandals are always worn on the arm, and round the neck too.</p>
+<details class="g"><summary><span lang="sa">पदार्थाः</span> Word by word</summary><dl><div><dt lang="sa">कुङ्कुम-आदीनि</dt><dd>saffron powder and the rest</dd></div><div><dt lang="sa">चिह्नानि</dt><dd>marks</dd></div><div><dt lang="sa">तस्याः</dt><dd>her</dd></div><div><dt lang="sa">प्रीत्या एव</dt><dd>for pleasing only</dd></div><div><dt lang="sa">दध्महे</dt><dd>we wear</dd></div><div><dt lang="sa">अतः</dt><dd>so</dd></div><div><dt lang="sa">तत्-पादुका</dt><dd>her sandal</dd></div><div><dt lang="sa">बाहौ</dt><dd>on the arm</dd></div><div><dt lang="sa">कण्ठे अपि</dt><dd>on the neck too</dd></div><div><dt lang="sa">ध्रियते</dt><dd>is worn</dd></div><div><dt lang="sa">सदा</dt><dd>always</dd></div></dl></details>
+</article>
+<article class="v" id="v31">
+<a class="num" href="#v31" title="Verse 31">३१</a>
+<p class="mula" lang="sa">जीवन्मुक्ता वयं तस्माच्छ्रीविद्योपासकाः सदा ।<br>श्रूयते श्रुतिरत्राऽर्थे सर्वशास्त्रैकसंमता ॥</p>
+<p class="tr">“So we, who always worship Śrīvidyā, are free while we live. On this matter there is a text of the Veda which all the sciences accept:</p>
+<details class="g"><summary><span lang="sa">पदार्थाः</span> Word by word</summary><dl><div><dt lang="sa">जीवन्-मुक्ताः</dt><dd>free while living</dd></div><div><dt lang="sa">वयम्</dt><dd>we</dd></div><div><dt lang="sa">तस्मात्</dt><dd>so</dd></div><div><dt lang="sa">श्री-विद्या-उपासकाः</dt><dd>worshippers of Śrīvidyā</dd></div><div><dt lang="sa">सदा</dt><dd>always</dd></div><div><dt lang="sa">श्रूयते</dt><dd>is heard</dd></div><div><dt lang="sa">श्रुतिः</dt><dd>a text of the Veda</dd></div><div><dt lang="sa">अत्र</dt><dd>this</dd></div><div><dt lang="sa">अर्थे</dt><dd>on matter</dd></div><div><dt lang="sa">सर्व-शास्त्र-एक-संमता</dt><dd>which all the sciences accept</dd></div></dl></details>
+</article>
+<article class="v" id="v32">
+<a class="num" href="#v32" title="Verse 32">३२</a>
+<p class="mula" lang="sa">विद्यां यो वेद चाऽविद्यां स तीर्त्वाऽविद्यया मृतिम् ।<br>विद्ययाऽमृतमश्नाति नेतरे मुक्तिभागिनः ॥</p>
+<p class="tr">“‘He who knows both knowledge and ignorance crosses death by ignorance and by knowledge tastes the deathless.’ No others share in liberation.</p>
+<details class="g"><summary><span lang="sa">पदार्थाः</span> Word by word</summary><dl><div><dt lang="sa">विद्याम्</dt><dd>knowledge</dd></div><div><dt lang="sa">यः</dt><dd>who</dd></div><div><dt lang="sa">वेद</dt><dd>knows</dd></div><div><dt lang="sa">च</dt><dd>and</dd></div><div><dt lang="sa">अविद्याम्</dt><dd>ignorance</dd></div><div><dt lang="sa">सः</dt><dd>he</dd></div><div><dt lang="sa">तीर्त्वा</dt><dd>having crossed</dd></div><div><dt lang="sa">अविद्यया</dt><dd>by ignorance</dd></div><div><dt lang="sa">मृतिम्</dt><dd>death</dd></div><div><dt lang="sa">विद्यया</dt><dd>by knowledge</dd></div><div><dt lang="sa">अमृतम्</dt><dd>the deathless</dd></div><div><dt lang="sa">अश्नाति</dt><dd>tastes</dd></div><div><dt lang="sa">न</dt><dd>not</dd></div><div><dt lang="sa">इतरे</dt><dd>others</dd></div><div><dt lang="sa">मुक्ति-भागिनः</dt><dd>sharers in liberation</dd></div></dl></details>
+<div class="notes"><h3>Notes</h3><ul><li>This is <i>Īśā Upaniṣad</i> 11, a little changed. The Śāktas take “knowledge” (<i>vidyā</i>) as the name of their goddess.</li></ul></div>
+</article>
+<article class="v" id="v33">
+<a class="num" href="#v33" title="Verse 33">३३</a>
+<p class="mula" lang="sa">प्रकृतिश्चेश्वरश्चेति तयोरैक्यप्रदर्शनात् ।<br>सदेव सोम्येदमिति श्रुतिः प्रकृतिबोधिका ॥</p>
+<p class="tr">“‘Nature and the Lord’: since the oneness of these two is shown, the text ‘Being alone, dear boy, was this’ teaches Nature.</p>
+<details class="g"><summary><span lang="sa">पदार्थाः</span> Word by word</summary><dl><div><dt lang="sa">प्रकृतिः</dt><dd>Nature</dd></div><div><dt lang="sa">च</dt><dd>and</dd></div><div><dt lang="sa">ईश्वरः</dt><dd>the Lord</dd></div><div><dt lang="sa">च इति</dt><dd>and</dd></div><div><dt lang="sa">तयोः</dt><dd>of the two</dd></div><div><dt lang="sa">ऐक्य-प्रदर्शनात्</dt><dd>since the oneness is shown</dd></div><div><dt lang="sa">सत् एव</dt><dd>being alone</dd></div><div><dt lang="sa">सोम्य</dt><dd>dear boy</dd></div><div><dt lang="sa">इदम्</dt><dd>this</dd></div><div><dt lang="sa">इति</dt><dd>thus</dd></div><div><dt lang="sa">श्रुतिः</dt><dd>the text of the Veda</dd></div><div><dt lang="sa">प्रकृति-बोधिका</dt><dd>teaches Nature</dd></div></dl></details>
+<div class="notes"><h3>Notes</h3><ul><li>The text is <i>Chāndogya Upaniṣad</i> 6.2.1.</li></ul></div>
+</article>
+<article class="v" id="v34">
+<a class="num" href="#v34" title="Verse 34">३४</a>
+<p class="mula" lang="sa">अतः शक्तिमतस्थानां भुक्तिमुक्ती करस्थिते ।<br>प्रणवादिव रुद्राद्या भवन्त्यस्याश्च शक्तयः ॥</p>
+<p class="tr">“So for those who stand in the creed of Śakti enjoyment and freedom lie in the hand. As Rudra and the others come from the <i>oṃ</i>, so do the powers come from her.</p>
+<details class="g"><summary><span lang="sa">पदार्थाः</span> Word by word</summary><dl><div><dt lang="sa">अतः</dt><dd>so</dd></div><div><dt lang="sa">शक्ति-मत-स्थानाम्</dt><dd>of those who stand in the creed of Śakti</dd></div><div><dt lang="sa">भुक्ति-मुक्ती</dt><dd>enjoyment and freedom</dd></div><div><dt lang="sa">कर-स्थिते</dt><dd>lie in the hand</dd></div><div><dt lang="sa">प्रणवात्</dt><dd>from the <i>oṃ</i></dd></div><div><dt lang="sa">इव</dt><dd>as</dd></div><div><dt lang="sa">रुद्र-आद्याः</dt><dd>Rudra and the others</dd></div><div><dt lang="sa">भवन्ति</dt><dd>come</dd></div><div><dt lang="sa">अस्याः</dt><dd>from her</dd></div><div><dt lang="sa">च</dt><dd>and</dd></div><div><dt lang="sa">शक्तयः</dt><dd>the powers</dd></div></dl></details>
+</article>
+<article class="v" id="v35">
+<a class="num" href="#v35" title="Verse 35">३५</a>
+<p class="mula" lang="sa">अतः सर्वादिभूतस्य शम्भोः शक्तिश्च कारणम् ।<br>अविनाभूतसंबन्धश्चन्द्रचन्द्रिकयोरिव ॥</p>
+<p class="tr">“So the cause is the Power of Śambhu, who is the first of all; and the two are never one without the other, like the moon and the moonlight.</p>
+<details class="g"><summary><span lang="sa">पदार्थाः</span> Word by word</summary><dl><div><dt lang="sa">अतः</dt><dd>so</dd></div><div><dt lang="sa">सर्व-आदि-भूतस्य</dt><dd>who is the first of all</dd></div><div><dt lang="sa">शम्भोः</dt><dd>of Śambhu</dd></div><div><dt lang="sa">शक्तिः</dt><dd>the Power</dd></div><div><dt lang="sa">च</dt><dd>and</dd></div><div><dt lang="sa">कारणम्</dt><dd>the cause</dd></div><div><dt lang="sa">अविना-भूत-संबन्धः</dt><dd>a bond of never being one without the other</dd></div><div><dt lang="sa">चन्द्र-चन्द्रिकयोः इव</dt><dd>as of the moon and the moonlight</dd></div></dl></details>
+</article>
+<article class="v" id="v36">
+<a class="num" href="#v36" title="Verse 36">३६</a>
+<p class="mula" lang="sa">तस्माद्भगवती विद्या ननु स्वाधीनवल्लभा ।<br>भवादृशानां सदृशमस्मन्मतमनुत्तमम् ॥</p>
+<p class="tr">“So the blessed Goddess is Knowledge, and her beloved is in her power. Our creed, than which there is none higher, is the one fit for men like you.”</p>
+<details class="g"><summary><span lang="sa">पदार्थाः</span> Word by word</summary><dl><div><dt lang="sa">तस्मात्</dt><dd>so</dd></div><div><dt lang="sa">भगवती</dt><dd>the blessed Goddess</dd></div><div><dt lang="sa">विद्या</dt><dd>is Knowledge</dd></div><div><dt lang="sa">ननु</dt><dd>surely</dd></div><div><dt lang="sa">स्वाधीन-वल्लभा</dt><dd>whose beloved is in her power</dd></div><div><dt lang="sa">भवादृशानाम्</dt><dd>for men like you</dd></div><div><dt lang="sa">सदृशम्</dt><dd>fit</dd></div><div><dt lang="sa">अस्मत्-मतम्</dt><dd>our creed</dd></div><div><dt lang="sa">अनुत्तमम्</dt><dd>than which none is higher</dd></div></dl></details>
+</article>
+<article class="v" id="v37">
+<a class="num" href="#v37" title="Verse 37">३७</a>
+<p class="mula" lang="sa">इत्थमुक्तेषु तेष्वेषः शङ्कराचार्यदेशिकः ।<br>निश्चितं बोधयामास वेदवेदान्तवाक्चयैः ॥</p>
+<p class="tr">When they had said this, the teacher Śaṅkarācārya taught them what is settled, with heaps of words of the Veda and the Vedānta:</p>
+<details class="g"><summary><span lang="sa">पदार्थाः</span> Word by word</summary><dl><div><dt lang="sa">इत्थम्</dt><dd>thus</dd></div><div><dt lang="sa">उक्तेषु</dt><dd>when had spoken</dd></div><div><dt lang="sa">तेषु</dt><dd>they</dd></div><div><dt lang="sa">एषः</dt><dd>this</dd></div><div><dt lang="sa">शङ्कराचार्य-देशिकः</dt><dd>the teacher Śaṅkarācārya</dd></div><div><dt lang="sa">निश्चितम्</dt><dd>what is settled</dd></div><div><dt lang="sa">बोधयामास</dt><dd>taught</dd></div><div><dt lang="sa">वेद-वेदान्त-वाक्-चयैः</dt><dd>with heaps of words of the Veda and the Vedānta</dd></div></dl></details>
+</article>
+<article class="v" id="v38">
+<a class="num" href="#v38" title="Verse 38">३८</a>
+<p class="mula" lang="sa">भवदुक्ता भवानी या संसारार्णवतारिणी ।<br>तथापि पुरुषोत्कर्षादीशः कैवल्यदायकः ॥</p>
+<p class="tr">“The Bhavānī of whom you speak does carry one across the ocean of the round of births. And yet, since the Person is higher, it is the Lord who gives final freedom.</p>
+<details class="g"><summary><span lang="sa">पदार्थाः</span> Word by word</summary><dl><div><dt lang="sa">भवत्-उक्ता</dt><dd>of whom you speak</dd></div><div><dt lang="sa">भवानी</dt><dd>Bhavānī</dd></div><div><dt lang="sa">या</dt><dd>who</dd></div><div><dt lang="sa">संसार-अर्णव-तारिणी</dt><dd>carries one across the ocean of the round of births</dd></div><div><dt lang="sa">तथा अपि</dt><dd>and yet</dd></div><div><dt lang="sa">पुरुष-उत्कर्षात्</dt><dd>since the Person is higher</dd></div><div><dt lang="sa">ईशः</dt><dd>the Lord</dd></div><div><dt lang="sa">कैवल्य-दायकः</dt><dd>gives final freedom</dd></div></dl></details>
+<div class="notes"><h3>Notes</h3><ul><li>The argument uses the old pair: the Person (<i>puruṣa</i>, here the Lord) and Nature (<i>prakṛti</i>, here Śakti).</li></ul></div>
+</article>
+<article class="v" id="v39">
+<a class="num" href="#v39" title="Verse 39">३९</a>
+<p class="mula" lang="sa">यदा पश्यति चात्मानं केवलं परमार्थतः ।<br>मायामात्रं जगत्सर्वं तदा भवति निर्वृतिः ॥</p>
+<p class="tr">“When a man sees the Self, alone, in ultimate truth, and sees that the whole world is only <i>māyā</i>, then there is peace.</p>
+<details class="g"><summary><span lang="sa">पदार्थाः</span> Word by word</summary><dl><div><dt lang="sa">यदा</dt><dd>when</dd></div><div><dt lang="sa">पश्यति</dt><dd>sees</dd></div><div><dt lang="sa">च</dt><dd>and</dd></div><div><dt lang="sa">आत्मानम्</dt><dd>the Self</dd></div><div><dt lang="sa">केवलम्</dt><dd>alone</dd></div><div><dt lang="sa">परम-अर्थतः</dt><dd>in ultimate truth</dd></div><div><dt lang="sa">माया-मात्रम्</dt><dd>only <i>māyā</i></dd></div><div><dt lang="sa">जगत्</dt><dd>the world</dd></div><div><dt lang="sa">सर्वम्</dt><dd>whole</dd></div><div><dt lang="sa">तदा</dt><dd>then</dd></div><div><dt lang="sa">भवति</dt><dd>there is</dd></div><div><dt lang="sa">निर्वृतिः</dt><dd>peace</dd></div></dl></details>
+</article>
+<article class="v" id="v40">
+<a class="num" href="#v40" title="Verse 40">४०</a>
+<p class="mula" lang="sa">आत्मानमात्मना ध्यात्वा मुक्तो भवति नान्यथा ।<br>ईश्वरः प्रकृतिं त्यक्त्वा वर्ततेऽजामिति श्रुतेः ॥</p>
+<p class="tr">“By meditating on the Self with the self one becomes free, and not otherwise. The Lord stands apart, having left Nature: so says the text ‘the unborn one’.</p>
+<details class="g"><summary><span lang="sa">पदार्थाः</span> Word by word</summary><dl><div><dt lang="sa">आत्मानम्</dt><dd>the Self</dd></div><div><dt lang="sa">आत्मना</dt><dd>with the self</dd></div><div><dt lang="sa">ध्यात्वा</dt><dd>having meditated on</dd></div><div><dt lang="sa">मुक्तः</dt><dd>free</dd></div><div><dt lang="sa">भवति</dt><dd>becomes</dd></div><div><dt lang="sa">न</dt><dd>not</dd></div><div><dt lang="sa">अन्यथा</dt><dd>otherwise</dd></div><div><dt lang="sa">ईश्वरः</dt><dd>the Lord</dd></div><div><dt lang="sa">प्रकृतिम्</dt><dd>Nature</dd></div><div><dt lang="sa">त्यक्त्वा</dt><dd>having left</dd></div><div><dt lang="sa">वर्तते</dt><dd>stands</dd></div><div><dt lang="sa">अजाम् इति</dt><dd>“the unborn one”</dd></div><div><dt lang="sa">श्रुतेः</dt><dd>from the Veda</dd></div></dl></details>
+<div class="notes"><h3>Notes</h3><ul><li>The text is <i>Śvetāśvatara Upaniṣad</i> 4.5, where the one unborn male leaves the unborn female, Nature, when he has enjoyed her.</li><li>Reading: <span lang="sa">ज्ञात्वा</span> B, C, “by knowing”.</li></ul></div>
+</article>
+<article class="v" id="v41">
+<a class="num" href="#v41" title="Verse 41">४१</a>
+<p class="mula" lang="sa">विकारकर्त्री प्रकृतिः प्रकृतेः परतः शिवः ।<br>तद्विज्ञानेन कैवल्यं परमात्मेति सोच्यते ॥</p>
+<p class="tr">“Nature is the maker of changes; Śiva is beyond Nature. By knowing him there is final freedom; and he is called the highest Self.</p>
+<details class="g"><summary><span lang="sa">पदार्थाः</span> Word by word</summary><dl><div><dt lang="sa">विकार-कर्त्री</dt><dd>the maker of changes</dd></div><div><dt lang="sa">प्रकृतिः</dt><dd>Nature</dd></div><div><dt lang="sa">प्रकृतेः</dt><dd>than Nature</dd></div><div><dt lang="sa">परतः</dt><dd>beyond</dd></div><div><dt lang="sa">शिवः</dt><dd>Śiva</dd></div><div><dt lang="sa">तत्-विज्ञानेन</dt><dd>by knowing him</dd></div><div><dt lang="sa">कैवल्यम्</dt><dd>final freedom</dd></div><div><dt lang="sa">परम-आत्मा इति</dt><dd>the highest Self</dd></div><div><dt lang="sa">सः</dt><dd>he</dd></div><div><dt lang="sa">उच्यते</dt><dd>is called</dd></div></dl></details>
+</article>
+<article class="v" id="v42">
+<a class="num" href="#v42" title="Verse 42">४२</a>
+<p class="mula" lang="sa">ज्ञानस्य मोक्षहेतुत्वे जाते मोक्षे क्व वर्तते ।<br>ईश्वरव्यतिरिक्ताया नश्वरत्वाज्जगत्ततेः ॥</p>
+<p class="tr">“Since knowledge is the cause of freedom, when freedom has come where is [Nature]? For the whole spread of the world, apart from the Lord, perishes.</p>
+<details class="g"><summary><span lang="sa">पदार्थाः</span> Word by word</summary><dl><div><dt lang="sa">ज्ञानस्य</dt><dd>of knowledge</dd></div><div><dt lang="sa">मोक्ष-हेतुत्वे</dt><dd>being the cause of freedom</dd></div><div><dt lang="sa">जाते</dt><dd>when has come</dd></div><div><dt lang="sa">मोक्षे</dt><dd>freedom</dd></div><div><dt lang="sa">क्व</dt><dd>where</dd></div><div><dt lang="sa">वर्तते</dt><dd>is</dd></div><div><dt lang="sa">ईश्वर-व्यतिरिक्तायाः</dt><dd>apart from the Lord</dd></div><div><dt lang="sa">नश्वरत्वात्</dt><dd>since [it] perishes</dd></div><div><dt lang="sa">जगत्-ततेः</dt><dd>of the spread of the world</dd></div></dl></details>
+<div class="notes"><h3>Notes</h3><ul><li>The subject of “where is” is not named; Nature is supplied from the verses before.</li></ul></div>
+</article>
+<article class="v" id="v43">
+<a class="num" href="#v43" title="Verse 43">४३</a>
+<p class="mula" lang="sa">अज्ञानं जीवनिष्ठं तु निवर्त्य ज्ञानमप्यहो ।<br>कतकक्षोदवत्तोयं स्वयमेव विनश्यति ॥</p>
+<p class="tr">“Ignorance rests in the living being. And the knowledge that removes it, ah, perishes of itself as well, like the powdered <i>kataka</i> nut in water.</p>
+<details class="g"><summary><span lang="sa">पदार्थाः</span> Word by word</summary><dl><div><dt lang="sa">अज्ञानम्</dt><dd>ignorance</dd></div><div><dt lang="sa">जीव-निष्ठम्</dt><dd>rests in the living being</dd></div><div><dt lang="sa">तु</dt><dd>but</dd></div><div><dt lang="sa">निवर्त्य</dt><dd>having removed</dd></div><div><dt lang="sa">ज्ञानम् अपि</dt><dd>knowledge too</dd></div><div><dt lang="sa">अहो</dt><dd>ah</dd></div><div><dt lang="sa">कतक-क्षोद-वत्</dt><dd>like the powdered <i>kataka</i> nut</dd></div><div><dt lang="sa">तोयम्</dt><dd>water</dd></div><div><dt lang="sa">स्वयम् एव</dt><dd>of itself</dd></div><div><dt lang="sa">विनश्यति</dt><dd>perishes</dd></div></dl></details>
+<div class="notes"><h3>Notes</h3><ul><li>The powder clears muddy water: it makes the mud sink, and sinks with it. The same image is in <i>Ātmabodha</i> 5.</li></ul></div>
+</article>
+<article class="v" id="v44">
+<a class="num" href="#v44" title="Verse 44">४४</a>
+<p class="mula" lang="sa">अतो ब्रह्मपरिज्ञानाद्ब्रह्मैव भवति श्रुतेः ।<br>मायाऽपि वर्तते नित्यमीश्वरस्य नियोगतः ॥</p>
+<p class="tr">“So by knowledge of Brahman one becomes Brahman itself, as the Veda says. <i>Māyā</i> too goes on always by the command of the Lord.</p>
+<details class="g"><summary><span lang="sa">पदार्थाः</span> Word by word</summary><dl><div><dt lang="sa">अतः</dt><dd>so</dd></div><div><dt lang="sa">ब्रह्म-परिज्ञानात्</dt><dd>by knowledge of Brahman</dd></div><div><dt lang="sa">ब्रह्म एव</dt><dd>Brahman itself</dd></div><div><dt lang="sa">भवति</dt><dd>one becomes</dd></div><div><dt lang="sa">श्रुतेः</dt><dd>from the Veda</dd></div><div><dt lang="sa">माया अपि</dt><dd><i>māyā</i> too</dd></div><div><dt lang="sa">वर्तते</dt><dd>goes on</dd></div><div><dt lang="sa">नित्यम्</dt><dd>always</dd></div><div><dt lang="sa">ईश्वरस्य</dt><dd>of the Lord</dd></div><div><dt lang="sa">नियोगतः</dt><dd>by the command</dd></div></dl></details>
+<div class="notes"><h3>Notes</h3><ul><li>The text is <i>Muṇḍaka Upaniṣad</i> 3.2.9.</li></ul></div>
+</article>
+<article class="v" id="v45">
+<a class="num" href="#v45" title="Verse 45">४५</a>
+<p class="mula" lang="sa">तदुपासनया मूढ मनःशुद्धिकरी भवेत् ।<br>विशुद्धायां मनोवृत्तौ सद्यो मोक्षः प्रजायते ॥</p>
+<p class="tr">“When she is worshipped, deluded man, she would purify the mind; and when the working of the mind is pure, freedom is born at once.</p>
+<details class="g"><summary><span lang="sa">पदार्थाः</span> Word by word</summary><dl><div><dt lang="sa">तत्-उपासनया</dt><dd>by worship of her</dd></div><div><dt lang="sa">मूढ</dt><dd>O deluded man</dd></div><div><dt lang="sa">मनः-शुद्धि-करी</dt><dd>making the mind pure</dd></div><div><dt lang="sa">भवेत्</dt><dd>she would be</dd></div><div><dt lang="sa">विशुद्धायाम्</dt><dd>when pure</dd></div><div><dt lang="sa">मनः-वृत्तौ</dt><dd>the working of the mind</dd></div><div><dt lang="sa">सद्यः</dt><dd>at once</dd></div><div><dt lang="sa">मोक्षः</dt><dd>freedom</dd></div><div><dt lang="sa">प्रजायते</dt><dd>is born</dd></div></dl></details>
+</article>
+<article class="v" id="v46">
+<a class="num" href="#v46" title="Verse 46">४६</a>
+<p class="mula" lang="sa">विधूय पापपटलं यया पश्यति तत्पदम् ।<br>साऽपि विद्या महेशस्य नियोगवशवर्तिनी ॥</p>
+<p class="tr">“The knowledge by which one shakes off the covering of sin and sees that place: she too acts under the command of the Great Lord.</p>
+<details class="g"><summary><span lang="sa">पदार्थाः</span> Word by word</summary><dl><div><dt lang="sa">विधूय</dt><dd>having shaken off</dd></div><div><dt lang="sa">पाप-पटलम्</dt><dd>the covering of sin</dd></div><div><dt lang="sa">यया</dt><dd>by which</dd></div><div><dt lang="sa">पश्यति</dt><dd>one sees</dd></div><div><dt lang="sa">तत्-पदम्</dt><dd>that place</dd></div><div><dt lang="sa">सा अपि</dt><dd>she too</dd></div><div><dt lang="sa">विद्या</dt><dd>knowledge</dd></div><div><dt lang="sa">महा-ईशस्य</dt><dd>of the Great Lord</dd></div><div><dt lang="sa">नियोग-वश-वर्तिनी</dt><dd>acts under the command</dd></div></dl></details>
+</article>
+<article class="v" id="v47">
+<a class="num" href="#v47" title="Verse 47">४७</a>
+<p class="mula" lang="sa">अयं हि भगवानीशः स्वयंज्योतिः सनातनः ।<br>परमात्मा परं ब्रह्म तस्मादन्यन्न किञ्चन ॥</p>
+<p class="tr">“For this blessed Lord is his own light, eternal, the highest Self, the supreme Brahman. There is nothing at all other than him.</p>
+<details class="g"><summary><span lang="sa">पदार्थाः</span> Word by word</summary><dl><div><dt lang="sa">अयम् हि</dt><dd>for this</dd></div><div><dt lang="sa">भगवान्</dt><dd>blessed</dd></div><div><dt lang="sa">ईशः</dt><dd>Lord</dd></div><div><dt lang="sa">स्वयम्-ज्योतिः</dt><dd>his own light</dd></div><div><dt lang="sa">सनातनः</dt><dd>eternal</dd></div><div><dt lang="sa">परम-आत्मा</dt><dd>the highest Self</dd></div><div><dt lang="sa">परम् ब्रह्म</dt><dd>the supreme Brahman</dd></div><div><dt lang="sa">तस्मात्</dt><dd>than him</dd></div><div><dt lang="sa">अन्यत्</dt><dd>other</dd></div><div><dt lang="sa">न किञ्चन</dt><dd>nothing at all</dd></div></dl></details>
+</article>
+<article class="v" id="v48">
+<a class="num" href="#v48" title="Verse 48">४८</a>
+<p class="mula" lang="sa">भवानीभजका यूयमीदृशोपासनान्यतः ।<br>विसृज्य कुङ्कुमाद्यङ्कान् पादुकाधारणान्यपि ॥</p>
+<p class="tr">“So, worshippers of Bhavānī, throw away worship of this kind, the marks of saffron powder and the rest, and the wearing of sandals,</p>
+<details class="g"><summary><span lang="sa">पदार्थाः</span> Word by word</summary><dl><div><dt lang="sa">भवानी-भजकाः</dt><dd>O worshippers of Bhavānī</dd></div><div><dt lang="sa">यूयम्</dt><dd>you</dd></div><div><dt lang="sa">ईदृश-उपासनानि</dt><dd>worship of this kind</dd></div><div><dt lang="sa">अतः</dt><dd>so</dd></div><div><dt lang="sa">विसृज्य</dt><dd>having thrown away</dd></div><div><dt lang="sa">कुङ्कुम-आदि-अङ्कान्</dt><dd>the marks of saffron powder and the rest</dd></div><div><dt lang="sa">पादुका-धारणानि अपि</dt><dd>the wearing of sandals too</dd></div></dl></details>
+</article>
+<article class="v" id="v49">
+<a class="num" href="#v49" title="Verse 49">४९</a>
+<p class="mula" lang="sa">शुद्धाद्वैतपरा भूत्वा सोऽहंभावनतत्पराः ।<br>मुक्ता भवत भो मूढा नान्यथा कल्पकोटिभिः ॥</p>
+<p class="tr">“give yourselves to pure non-duality, be intent on the thought ‘I am he’, and be free, you deluded men! There is no other way in ten million ages.</p>
+<details class="g"><summary><span lang="sa">पदार्थाः</span> Word by word</summary><dl><div><dt lang="sa">शुद्ध-अद्वैत-पराः</dt><dd>given to pure non-duality</dd></div><div><dt lang="sa">भूत्वा</dt><dd>having become</dd></div><div><dt lang="sa">सः अहम्-भावन-तत्पराः</dt><dd>intent on the thought “I am he”</dd></div><div><dt lang="sa">मुक्ताः</dt><dd>free</dd></div><div><dt lang="sa">भवत</dt><dd>be</dd></div><div><dt lang="sa">भोः</dt><dd>ho</dd></div><div><dt lang="sa">मूढाः</dt><dd>O deluded men</dd></div><div><dt lang="sa">न</dt><dd>not</dd></div><div><dt lang="sa">अन्यथा</dt><dd>otherwise</dd></div><div><dt lang="sa">कल्प-कोटिभिः</dt><dd>in ten million ages</dd></div></dl></details>
+</article>
+<article class="v" id="v50">
+<a class="num" href="#v50" title="Verse 50">५०</a>
+<p class="mula" lang="sa">मोक्षप्राप्त्यर्थमन्योऽत्र यत्नो नेषच्च विद्यते ।<br>इत्यादिश्रुतिवाग्जालैर्बोधिता देशिकेन ते ॥</p>
+<p class="tr">“For the winning of freedom there is not the least effort other than this.” With this and other nets of words from the Veda the teacher instructed them.</p>
+<details class="g"><summary><span lang="sa">पदार्थाः</span> Word by word</summary><dl><div><dt lang="sa">मोक्ष-प्राप्ति-अर्थम्</dt><dd>for the winning of freedom</dd></div><div><dt lang="sa">अन्यः</dt><dd>other</dd></div><div><dt lang="sa">अत्र</dt><dd>here</dd></div><div><dt lang="sa">यत्नः</dt><dd>effort</dd></div><div><dt lang="sa">न ईषत् च</dt><dd>not the least</dd></div><div><dt lang="sa">विद्यते</dt><dd>there is</dd></div><div><dt lang="sa">इत्यादि-श्रुति-वाक्-जालैः</dt><dd>with this and other nets of words from the Veda</dd></div><div><dt lang="sa">बोधिताः</dt><dd>instructed</dd></div><div><dt lang="sa">देशिकेन</dt><dd>by the teacher</dd></div><div><dt lang="sa">ते</dt><dd>they</dd></div></dl></details>
+</article>
+<article class="v" id="v51">
+<a class="num" href="#v51" title="Verse 51">५१</a>
+<p class="mula" lang="sa">शङ्कराचार्यवर्येण शक्तिमार्गपरायणाः ।<br>त्रिपुराम्बाकुमारश्च बिन्दुभुक्पूर्णबोधकः ॥</p>
+<p class="tr">So those followers of the way of Śakti were taught by the excellent Śaṅkarācārya: Tripurāmbākumāra, Bindubhuk, Pūrṇabodhaka,</p>
+<details class="g"><summary><span lang="sa">पदार्थाः</span> Word by word</summary><dl><div><dt lang="sa">शङ्कराचार्य-वर्येण</dt><dd>by the excellent Śaṅkarācārya</dd></div><div><dt lang="sa">शक्ति-मार्ग-परायणाः</dt><dd>followers of the way of Śakti</dd></div><div><dt lang="sa">त्रिपुराम्बाकुमारः</dt><dd>Tripurāmbākumāra</dd></div><div><dt lang="sa">च</dt><dd>and</dd></div><div><dt lang="sa">बिन्दुभुक्</dt><dd>Bindubhuk</dd></div><div><dt lang="sa">पूर्णबोधकः</dt><dd>Pūrṇabodhaka</dd></div></dl></details>
+<div class="notes"><h3>Notes</h3><ul><li>Where one name ends and the next begins, here and in 52, is not certain. The edition prints <span lang="sa">त्रिपुराम्बा कुमारश्च</span> as two words; it is read as one name, as the number of the pupils at 31.15–17 requires.</li></ul></div>
+</article>
+<article class="v" id="v52">
+<a class="num" href="#v52" title="Verse 52">५२</a>
+<p class="mula" lang="sa">पूर्णानन्दो वीरशाक्तः शुद्धविद्याकलानिधिः ।<br>नत्वा श्रीशङ्कराचार्यदेशिकेश्वरपादयोः ॥</p>
+<p class="tr">Pūrṇānanda, Vīraśākta and Śuddhavidyākalānidhi. They bowed at the feet of the revered Śaṅkarācārya, the lord of teachers,</p>
+<details class="g"><summary><span lang="sa">पदार्थाः</span> Word by word</summary><dl><div><dt lang="sa">पूर्णानन्दः</dt><dd>Pūrṇānanda</dd></div><div><dt lang="sa">वीरशाक्तः</dt><dd>Vīraśākta</dd></div><div><dt lang="sa">शुद्धविद्या-कलानिधिः</dt><dd>Śuddhavidyākalānidhi</dd></div><div><dt lang="sa">नत्वा</dt><dd>having bowed</dd></div><div><dt lang="sa">श्री-शङ्कराचार्य-देशिक-ईश्वर-पादयोः</dt><dd>at the feet of the revered Śaṅkarācārya, the lord of teachers</dd></div></dl></details>
+</article>
+<article class="v" id="v53">
+<a class="num" href="#v53" title="Verse 53">५३</a>
+<p class="mula" lang="sa">पादुकं कुङ्कुमाद्यानि चिह्नान्युत्सृज्य सर्वतः ।<br>शुद्धाद्वैतपराः सर्वे पञ्चपूजापरायणाः ॥</p>
+<p class="tr">cast off the sandals, the saffron powder and all the marks, and all gave themselves to pure non-duality and to the fivefold worship.</p>
+<details class="g"><summary><span lang="sa">पदार्थाः</span> Word by word</summary><dl><div><dt lang="sa">पादुकम्</dt><dd>the sandals</dd></div><div><dt lang="sa">कुङ्कुम-आद्यानि</dt><dd>saffron powder and the rest</dd></div><div><dt lang="sa">चिह्नानि</dt><dd>marks</dd></div><div><dt lang="sa">उत्सृज्य</dt><dd>having cast off</dd></div><div><dt lang="sa">सर्वतः</dt><dd>entirely</dd></div><div><dt lang="sa">शुद्ध-अद्वैत-पराः</dt><dd>given to pure non-duality</dd></div><div><dt lang="sa">सर्वे</dt><dd>all</dd></div><div><dt lang="sa">पञ्च-पूजा-परायणाः</dt><dd>devoted to the fivefold worship</dd></div></dl></details>
+</article>
+<article class="v" id="v54">
+<a class="num" href="#v54" title="Verse 54">५४</a>
+<p class="mula" lang="sa">यज्ञादिकानि कर्माणि कुर्वन्तो न्यवसन्सुखम्<br>इत्थं विधाय तत्रत्यानग्रजांस्तत्त्ववेदिनः<br>क्रमेण द्वारकां प्राप देशिकेन्द्रोऽप्यनन्यधीः ॥</p>
+<p class="tr">Doing sacrifice and the other works they lived happily. So he made the brahmins of that place knowers of the truth; and then by stages the lord of teachers, his mind on nothing else, came to Dvārakā.</p>
+<details class="g"><summary><span lang="sa">पदार्थाः</span> Word by word</summary><dl><div><dt lang="sa">यज्ञ-आदिकानि</dt><dd>sacrifice and the other</dd></div><div><dt lang="sa">कर्माणि</dt><dd>works</dd></div><div><dt lang="sa">कुर्वन्तः</dt><dd>doing</dd></div><div><dt lang="sa">न्यवसन्</dt><dd>they lived</dd></div><div><dt lang="sa">सुखम्</dt><dd>happily</dd></div><div><dt lang="sa">इत्थम्</dt><dd>thus</dd></div><div><dt lang="sa">विधाय</dt><dd>having made</dd></div><div><dt lang="sa">तत्रत्यान्</dt><dd>of that place</dd></div><div><dt lang="sa">अग्रजान्</dt><dd>the brahmins</dd></div><div><dt lang="sa">तत्त्व-वेदिनः</dt><dd>knowers of the truth</dd></div><div><dt lang="sa">क्रमेण</dt><dd>by stages</dd></div><div><dt lang="sa">द्वारकाम्</dt><dd>Dvārakā</dd></div><div><dt lang="sa">प्राप</dt><dd>reached</dd></div><div><dt lang="sa">देशिक-इन्द्रः अपि</dt><dd>the lord of teachers</dd></div><div><dt lang="sa">अनन्य-धीः</dt><dd>his mind on nothing else</dd></div></dl></details>
+<div class="notes"><h3>Notes</h3><ul><li>The edition prints <span lang="sa">न्यवसत्</span>, singular, corrected here to <span lang="sa">न्यवसन्</span>. The verse has three lines.</li></ul></div>
+</article>
+<article class="v" id="v55">
+<a class="num" href="#v55" title="Verse 55">५५</a>
+<p class="sp"><span lang="sa">विज्ञानकन्दः</span> Vijñānakanda</p>
+<p class="mula" lang="sa">श्रीशैलान्निर्गतोऽसौ प्रतिपथममलं क्षेत्रजातं प्रपश्यन्<br>कुर्वन् संचारपूतां धरणिमपि हठात्खण्डयन् दुर्मतानि ।<br>गत्वा चाप्युज्जयिन्यां व्यतनुत गुरुराट् शाक्तमार्गानुरक्तान्<br>शुद्धाद्वैतैकनिष्ठानिति च समवदश्चिद्विलासाऽग्रतः किम् ॥</p>
+<p class="tr">“He left Śrīśaila and on every road saw stainless holy places; he made the earth pure by walking on it, and broke false creeds by force; and when he had gone to Ujjayinī the king of teachers made those who loved the way of Śakti stand firm in pure non-duality alone. So you have told, Cidvilāsa. What came next?”</p>
+<details class="g"><summary><span lang="sa">पदार्थाः</span> Word by word</summary><dl><div><dt lang="sa">श्रीशैलात्</dt><dd>from Śrīśaila</dd></div><div><dt lang="sa">निर्गतः</dt><dd>having left</dd></div><div><dt lang="sa">असौ</dt><dd>he</dd></div><div><dt lang="sa">प्रति-पथम्</dt><dd>on every road</dd></div><div><dt lang="sa">अमलम्</dt><dd>stainless</dd></div><div><dt lang="sa">क्षेत्र-जातम्</dt><dd>the mass of holy places</dd></div><div><dt lang="sa">प्रपश्यन्</dt><dd>seeing</dd></div><div><dt lang="sa">कुर्वन्</dt><dd>making</dd></div><div><dt lang="sa">संचार-पूताम्</dt><dd>pure by [his] walking</dd></div><div><dt lang="sa">धरणिम् अपि</dt><dd>the earth</dd></div><div><dt lang="sa">हठात्</dt><dd>by force</dd></div><div><dt lang="sa">खण्डयन्</dt><dd>breaking</dd></div><div><dt lang="sa">दुर्-मतानि</dt><dd>false creeds</dd></div><div><dt lang="sa">गत्वा</dt><dd>having gone</dd></div><div><dt lang="sa">च अपि</dt><dd>and</dd></div><div><dt lang="sa">उज्जयिन्याम्</dt><dd>at Ujjayinī</dd></div><div><dt lang="sa">व्यतनुत</dt><dd>made</dd></div><div><dt lang="sa">गुरु-राट्</dt><dd>the king of teachers</dd></div><div><dt lang="sa">शाक्त-मार्ग-अनुरक्तान्</dt><dd>those who loved the way of Śakti</dd></div><div><dt lang="sa">शुद्ध-अद्वैत-एक-निष्ठान्</dt><dd>standing firm in pure non-duality alone</dd></div><div><dt lang="sa">इति</dt><dd>thus</dd></div><div><dt lang="sa">च</dt><dd>and</dd></div><div><dt lang="sa">समवदः</dt><dd>you told</dd></div><div><dt lang="sa">चिद्विलास</dt><dd>O Cidvilāsa</dd></div><div><dt lang="sa">अग्रतः</dt><dd>next</dd></div><div><dt lang="sa">किम्</dt><dd>what</dd></div></dl></details>
+<div class="notes"><h3>Notes</h3><ul><li>The edition prints °<span lang="sa">द्वैतकनिष्ठान्</span>, a slip for °<span lang="sa">द्वैतैकनिष्ठान्</span>.</li></ul></div>
+</article>
+<article class="v" id="v56">
+<a class="num" href="#v56" title="Verse 56">५६</a>
+<p class="sp"><span lang="sa">चिद्विलासः</span> Cidvilāsa</p>
+<p class="mula" lang="sa">विज्ञानकन्द कथयामि तदादितस्ते<br>श्रीदेशिकेन्द्ररचितं चरितं समस्तम् ।<br>आधत्स्व चेतसि न विस्मर किंचिदत्र<br>चित्रं पवित्रमिह तच्चरितं जगत्याम् ॥</p>
+<p class="tr">“Vijñānakanda, I shall tell you that from the beginning, all the deeds that the revered lord of teachers did. Lay it in your mind, and forget nothing of it: his story here on earth is wonderful and pure.”</p>
+<details class="g"><summary><span lang="sa">पदार्थाः</span> Word by word</summary><dl><div><dt lang="sa">विज्ञानकन्द</dt><dd>O Vijñānakanda</dd></div><div><dt lang="sa">कथयामि</dt><dd>I tell</dd></div><div><dt lang="sa">तत्</dt><dd>that</dd></div><div><dt lang="sa">आदितः</dt><dd>from the beginning</dd></div><div><dt lang="sa">ते</dt><dd>you</dd></div><div><dt lang="sa">श्री-देशिक-इन्द्र-रचितम्</dt><dd>done by the revered lord of teachers</dd></div><div><dt lang="sa">चरितम्</dt><dd>the deeds</dd></div><div><dt lang="sa">समस्तम्</dt><dd>all</dd></div><div><dt lang="sa">आधत्स्व</dt><dd>lay</dd></div><div><dt lang="sa">चेतसि</dt><dd>in the mind</dd></div><div><dt lang="sa">न विस्मर</dt><dd>do not forget</dd></div><div><dt lang="sa">किंचित्</dt><dd>anything</dd></div><div><dt lang="sa">अत्र</dt><dd>of it</dd></div><div><dt lang="sa">चित्रम्</dt><dd>wonderful</dd></div><div><dt lang="sa">पवित्रम्</dt><dd>pure</dd></div><div><dt lang="sa">इह</dt><dd>here</dd></div><div><dt lang="sa">तत्-चरितम्</dt><dd>his story</dd></div><div><dt lang="sa">जगत्याम्</dt><dd>on earth</dd></div></dl></details>
+<div class="notes"><h3>Notes</h3><ul><li>The edition numbers this verse 46, a slip for 56.</li></ul></div>
+</article>
+<article class="v" id="colophon">
+<p class="mula" lang="sa">इति श्रीमत्परमहंसपरिव्राजकाचार्यश्रीचिद्विलासयतीन्द्रविज्ञानकन्दतपोधनेन्द्रसंवादे शङ्करविजयविलासे त्रिंशोऽध्यायः ॥</p>
+<p class="tr">Here, in the <i>Śaṅkaravijayavilāsa</i>, the dialogue between the revered Cidvilāsa, lord of ascetics, teacher among the <i>paramahaṃsa</i> wanderers, and Vijñānakanda, lord among those whose wealth is austerity, ends the thirtieth chapter.</p>
+</article><nav class="nav"><a href="chidvilasa_29.html">‹ Previous</a><a href="index_chidvilasa.html">Contents</a><a href="chidvilasa_31.html">Next ›</a></nav></main><script>
+const $=(s,r=document)=>[...r.querySelectorAll(s)],get=k=>{try{return localStorage.getItem('dig.'+k)}catch(e){return null}},
+put=(k,v)=>{try{localStorage.setItem('dig.'+k,v)}catch(e){}};
+for(const c of $('#bar input[type=checkbox]')){
+  const s=get(c.name);if(s!==null)c.checked=s==='1';
+  const f=()=>{if(c.name==='sa')document.body.classList.toggle('nosa',!c.checked);else $('details.'+c.name).forEach(d=>d.open=c.checked)};
+  f();c.onchange=()=>{const at=$('.v').find(v=>v.getBoundingClientRect().bottom>80),y=at&&at.getBoundingClientRect().top;
+    put(c.name,c.checked?'1':'0');f();if(at)scrollBy(0,at.getBoundingClientRect().top-y)};
+}
+const form=document.querySelector('#bar form');
+form.onsubmit=e=>{e.preventDefault();const n=form.go.value;if(document.getElementById('v'+n))location.hash='v'+n};
+if(location.hash){const t=document.getElementById(location.hash.slice(1));if(t)t.scrollIntoView()}
+let was=[];addEventListener('beforeprint',()=>{was=$('details').filter(d=>!d.open);was.forEach(d=>d.open=true)});
+addEventListener('afterprint',()=>was.forEach(d=>d.open=false));
+</script>
+</body>
+</html>

@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>17. The house of Maṇḍana — Śaṅkaravijayavilāsa</title>
+<style>
+@font-face{font-family:"Adishila";src:url("assets/Adishila.ttf") format("truetype");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Adishila";src:url("assets/AdishilaSemiBoldB.ttf") format("truetype");font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:"Noto Serif";src:url("assets/NotoSerif-Regular.ttf") format("truetype");font-weight:400;font-style:normal;font-display:swap}
+
+:root{--bg:#fff;--fg:#1d1b1a;--mut:#6b6460;--line:#ded8d3;--acc:#a8321c;--d:#a8321c;--a:#2c5f8a;--soft:#f7f4f1}
+@media(prefers-color-scheme:dark){:root{--bg:#171514;--fg:#e9e4df;--mut:#a49b94;--line:#3a3532;--acc:#ee8a70;--d:#ee8a70;--a:#86b7e0;--soft:#211e1c}}
+*{box-sizing:border-box}
+html{scroll-padding-top:4rem}
+body{margin:0;background:var(--bg);color:var(--fg);font:1rem/1.65 "Noto Serif",Georgia,serif;overflow-wrap:break-word}
+[lang=sa]{font-family:"Adishila","Sanskrit 2003","Noto Serif Devanagari",serif;font-style:normal;font-size:1.2em;line-height:1.6}
+main{max-width:46rem;margin:0 auto;padding:1.5rem 1.1rem 5rem}
+a{color:var(--acc);text-decoration:none}a:hover{text-decoration:underline}
+:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+h1{font-size:1.7rem;line-height:1.35;margin:1.2rem 0 .2rem;font-weight:400;text-align:center}
+h1 [lang=sa]{font-size:1.25em;font-weight:700}
+.sub{text-align:center;color:var(--mut);margin:.2rem 0 1rem}
+.nav{display:flex;justify-content:space-between;gap:1rem;color:var(--mut)}
+#bar{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line)}
+#bar form{max-width:46rem;margin:0 auto;padding:.5rem 1.1rem;display:flex;flex-wrap:wrap;gap:.35rem .9rem;align-items:center;font-size:.85rem}
+#bar label{display:flex;align-items:center;gap:.35rem;white-space:nowrap}
+#bar input[type=number]{width:4.2rem;font:inherit;padding:.15rem .35rem;color:inherit;background:var(--soft);border:1px solid var(--line);border-radius:4px}
+input[type=checkbox]{accent-color:var(--acc)}
+#bar .go{margin-left:auto}
+.v{position:relative;border-top:1px solid var(--line);padding:1.7rem 0 1.3rem}
+.num{position:absolute;right:0;top:1.5rem;font-family:"Adishila",serif;font-size:1.25rem}
+.mula{font-size:1.5rem;line-height:1.65;margin:0 2.4rem .9rem 0;font-weight:700}
+.tr{font-size:1.08rem;margin:0 0 .9rem}
+details{margin:.55rem 0}
+summary{cursor:pointer;color:var(--mut);font-size:.88rem}
+summary [lang=sa]{color:var(--fg);font-size:1.25em;margin-right:.35rem}
+dl{margin:.4rem 0 .8rem}
+dl div{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:1rem;padding:.2rem 0;border-bottom:1px solid var(--line)}
+dt{font-size:1.1rem!important}dd{margin:0;font-size:.92rem}
+.t{border-left:2px solid var(--c);padding-left:1rem}
+.D{--c:var(--d)}.A{--c:var(--a)}
+.t summary [lang=sa],.ref [lang=sa]{color:var(--c)}
+.t p{margin:.5rem 0}
+.t .sa{font-size:1.12rem;margin-top:1rem}
+.t .en{font-size:.95rem;color:color-mix(in srgb,var(--fg) 78%,var(--bg))}.t .en b{color:var(--fg)}
+.t .vs{padding-left:1.6rem}
+.ref{font-size:.88rem;color:var(--mut);margin:.5rem 0}
+.notes{font-size:.88rem;background:var(--soft);padding:.6rem 1rem;margin-top:1rem;border-radius:4px}
+.notes h3{font-size:.88rem;margin:0;font-weight:400;color:var(--mut)}.notes ul{margin:.2rem 0;padding-left:1.1rem}
+body.nosa .t .sa{display:none}
+.wip{background:var(--soft);padding:.6rem 1rem;border-radius:4px;font-size:.92rem;margin:1rem 0}
+.toc{list-style:none;padding:0}.toc li{border-top:1px solid var(--line);padding:.9rem 0;display:grid;grid-template-columns:2.2rem 1fr;gap:.4rem}
+.toc .n{font-family:"Adishila",serif;font-size:1.35rem;color:var(--mut)}.toc .ti [lang=sa]{font-size:1.4rem;font-weight:700;display:block}
+.toc p{margin:.15rem 0;color:var(--mut);font-size:.92rem}
+@media print{#bar,.nav{display:none}main{max-width:none;padding:0}.v{break-inside:auto}.mula,.tr{break-inside:avoid}}
+</style>
+</head>
+<body>
+<style>.sp{color:var(--acc);margin:0 2.4rem .5rem 0;font-size:.95rem}.sp [lang=sa]{font-size:1.3rem;margin-right:.35rem}</style><div id="bar"><form><label><input type="checkbox" name="g">Word by word</label><label class="go">Verse <input type="number" name="go" min="1" max="51"></label></form></div><main><nav class="nav"><a href="chidvilasa_16.html">‹ Previous</a><a href="index_chidvilasa.html">Contents</a><a href="chidvilasa_18.html">Next ›</a></nav><h1><span lang="sa">सप्तदशोऽध्यायः</span></h1><p class="sub">Chapter 17. The house of Maṇḍana</p><article class="v" id="v1">
+<a class="num" href="#v1" title="Verse 1">१</a>
+<p class="mula" lang="sa">निःससार ततस्तस्मात्पुराद्रुद्राभिधानतः ।<br>छात्रैश्चित्रचरित्रैस्तैरन्वितो विस्मयाङ्कितैः ॥</p>
+<p class="tr">Then he set out from that city named for Rudra, with those pupils of wonderful conduct, themselves marked with wonder,</p>
+<details class="g"><summary><span lang="sa">पदार्थाः</span> Word by word</summary><dl><div><dt lang="sa">निःससार</dt><dd>he went out</dd></div><div><dt lang="sa">ततः</dt><dd>then</dd></div><div><dt lang="sa">तस्मात्</dt><dd>from that</dd></div><div><dt lang="sa">पुरात्</dt><dd>city</dd></div><div><dt lang="sa">रुद्र-अभिधानतः</dt><dd>named for Rudra</dd></div><div><dt lang="sa">छात्रैः</dt><dd>with pupils</dd></div><div><dt lang="sa">चित्र-चरित्रैः</dt><dd>of wonderful conduct</dd></div><div><dt lang="sa">तैः</dt><dd>those</dd></div><div><dt lang="sa">अन्वितः</dt><dd>accompanied</dd></div><div><dt lang="sa">विस्मय-अङ्कितैः</dt><dd>marked with wonder</dd></div></dl></details>
+</article>
+<article class="v" id="v2">
+<a class="num" href="#v2" title="Verse 2">२</a>
+<p class="mula" lang="sa">जेतुं मण्डनमिश्राख्यं विधातारमिवाऽपरम् ।<br>काश्मीरं विद्वदाधारं शुभाकरमवाप सः ॥</p>
+<p class="tr">to conquer the one called Maṇḍanamiśra, who was like a second Creator; and he reached Kashmir, the support of the learned, a mine of good things.</p>
+<details class="g"><summary><span lang="sa">पदार्थाः</span> Word by word</summary><dl><div><dt lang="sa">जेतुम्</dt><dd>to conquer</dd></div><div><dt lang="sa">मण्डनमिश्र-आख्यम्</dt><dd>the one called Maṇḍanamiśra</dd></div><div><dt lang="sa">विधातारम्</dt><dd>the Creator</dd></div><div><dt lang="sa">इव</dt><dd>like</dd></div><div><dt lang="sa">अपरम्</dt><dd>another</dd></div><div><dt lang="sa">काश्मीरम्</dt><dd>Kashmir</dd></div><div><dt lang="sa">विद्वत्-आधारम्</dt><dd>the support of the learned</dd></div><div><dt lang="sa">शुभ-आकरम्</dt><dd>a mine of good</dd></div><div><dt lang="sa">अवाप</dt><dd>reached</dd></div><div><dt lang="sa">सः</dt><dd>he</dd></div></dl></details>
+</article>
+<article class="v" id="v3">
+<a class="num" href="#v3" title="Verse 3">३</a>
+<p class="mula" lang="sa">इक्षवः सुवते मुक्ताः प्रतिपर्वसमुज्ज्वलाः ।<br>अकृष्टपच्या धरणी फलानि फलति स्फुटम् ॥</p>
+<p class="tr">There the sugar canes bear pearls that gleam at every joint, and the earth, untilled, clearly yields its fruits.</p>
+<details class="g"><summary><span lang="sa">पदार्थाः</span> Word by word</summary><dl><div><dt lang="sa">इक्षवः</dt><dd>sugar canes</dd></div><div><dt lang="sa">सुवते</dt><dd>bring forth</dd></div><div><dt lang="sa">मुक्ताः</dt><dd>pearls</dd></div><div><dt lang="sa">प्रति-पर्व-समुज्ज्वलाः</dt><dd>gleaming at every joint</dd></div><div><dt lang="sa">अ-कृष्ट-पच्या</dt><dd>ripening untilled</dd></div><div><dt lang="sa">धरणी</dt><dd>the earth</dd></div><div><dt lang="sa">फलानि</dt><dd>fruits</dd></div><div><dt lang="sa">फलति</dt><dd>yields</dd></div><div><dt lang="sa">स्फुटम्</dt><dd>clearly</dd></div></dl></details>
+</article>
+<article class="v" id="v4">
+<a class="num" href="#v4" title="Verse 4">४</a>
+<p class="mula" lang="sa">यदीयां सुषमां वीक्ष्य विलक्ष्या हरिदीश्वराः ।<br>यत्रैवं न्यवसन् प्रीताः शारदाश्रयणोद्यताः ॥</p>
+<p class="tr">The lords of the quarters, abashed at the sight of its beauty, came to live there, pleased, and eager to take refuge with Śāradā.</p>
+<details class="g"><summary><span lang="sa">पदार्थाः</span> Word by word</summary><dl><div><dt lang="sa">यदीयाम्</dt><dd>whose</dd></div><div><dt lang="sa">सुषमाम्</dt><dd>beauty</dd></div><div><dt lang="sa">वीक्ष्य</dt><dd>having seen</dd></div><div><dt lang="sa">विलक्ष्याः</dt><dd>abashed</dd></div><div><dt lang="sa">हरित्-ईश्वराः</dt><dd>lords of the quarters</dd></div><div><dt lang="sa">यत्र</dt><dd>where</dd></div><div><dt lang="sa">एवम्</dt><dd>thus</dd></div><div><dt lang="sa">न्यवसन्</dt><dd>lived</dd></div><div><dt lang="sa">प्रीताः</dt><dd>pleased</dd></div><div><dt lang="sa">शारदा-आश्रयण-उद्यताः</dt><dd>eager to take refuge with Śāradā</dd></div></dl></details>
+<div class="notes"><h3>Notes</h3><ul><li>Reading: <span lang="sa">विलज्जा</span> B, C, with the same sense.</li></ul></div>
+</article>
+<article class="v" id="v5">
+<a class="num" href="#v5" title="Verse 5">५</a>
+<p class="mula" lang="sa">मन्दारः पारिजातो वा दिव्येको हि विराजते ।<br>यत्रत्यास्तरवः सर्वे वाञ्छितार्थफलप्रदाः ॥</p>
+<p class="tr">In heaven there shines only one, the Mandāra or the Pārijāta. The trees of that land, every one of them, give the fruit that is desired:</p>
+<details class="g"><summary><span lang="sa">पदार्थाः</span> Word by word</summary><dl><div><dt lang="sa">मन्दारः</dt><dd>the Mandāra, coral tree</dd></div><div><dt lang="sa">पारिजातः</dt><dd>the Pārijāta</dd></div><div><dt lang="sa">वा</dt><dd>or</dd></div><div><dt lang="sa">दिवि</dt><dd>in heaven</dd></div><div><dt lang="sa">एकः</dt><dd>one</dd></div><div><dt lang="sa">हि</dt><dd>for</dd></div><div><dt lang="sa">विराजते</dt><dd>shines</dd></div><div><dt lang="sa">यत्रत्याः</dt><dd>of that place</dd></div><div><dt lang="sa">तरवः</dt><dd>trees</dd></div><div><dt lang="sa">सर्वे</dt><dd>all</dd></div><div><dt lang="sa">वाञ्छित-अर्थ-फल-प्रदाः</dt><dd>giving the desired thing as fruit</dd></div></dl></details>
+</article>
+<article class="v" id="v6">
+<a class="num" href="#v6" title="Verse 6">६</a>
+<p class="mula" lang="sa">दाडिमः पनसो बिल्वो नारिङ्गो मातुलिङ्गकः ।<br>कोविदारो दन्तशठः केसरो लिकुचद्रुमः ॥</p>
+<p class="tr">pomegranate, jackfruit, bilva, orange, citron, <i>kovidāra</i>, lime, <i>kesara</i> and the <i>likuca</i> tree.</p>
+<details class="g"><summary><span lang="sa">पदार्थाः</span> Word by word</summary><dl><div><dt lang="sa">दाडिमः</dt><dd>pomegranate</dd></div><div><dt lang="sa">पनसः</dt><dd>jackfruit</dd></div><div><dt lang="sa">बिल्वः</dt><dd>bilva</dd></div><div><dt lang="sa">नारिङ्गः</dt><dd>orange</dd></div><div><dt lang="sa">मातुलिङ्गकः</dt><dd>citron</dd></div><div><dt lang="sa">कोविदारः</dt><dd><i>kovidāra</i>, mountain ebony</dd></div><div><dt lang="sa">दन्तशठः</dt><dd><i>dantaśaṭha</i>, a lime</dd></div><div><dt lang="sa">केसरः</dt><dd><i>kesara</i>, the bakula</dd></div><div><dt lang="sa">लिकुच-द्रुमः</dt><dd>the <i>likuca</i> tree, a breadfruit</dd></div></dl></details>
+</article>
+<article class="v" id="v7">
+<a class="num" href="#v7" title="Verse 7">७</a>
+<p class="mula" lang="sa">अयत्ननिर्मिताः सेकमरन्दैरेव तुन्दिलाः ।<br>फलन्ति वाञ्छितानर्थान् समर्थाः स्वर्द्रुमा इव ॥</p>
+<p class="tr">Grown without effort, swollen just with the watering of their own nectar, they bear the things desired, able as the trees of heaven.</p>
+<details class="g"><summary><span lang="sa">पदार्थाः</span> Word by word</summary><dl><div><dt lang="sa">अ-यत्न-निर्मिताः</dt><dd>made without effort</dd></div><div><dt lang="sa">सेक-मरन्दैः</dt><dd>with nectar for watering</dd></div><div><dt lang="sa">एव</dt><dd>just</dd></div><div><dt lang="sa">तुन्दिलाः</dt><dd>swollen</dd></div><div><dt lang="sa">फलन्ति</dt><dd>they bear</dd></div><div><dt lang="sa">वाञ्छितान्</dt><dd>desired</dd></div><div><dt lang="sa">अर्थान्</dt><dd>things</dd></div><div><dt lang="sa">समर्थाः</dt><dd>able</dd></div><div><dt lang="sa">स्वर्-द्रुमाः</dt><dd>the trees of heaven</dd></div><div><dt lang="sa">इव</dt><dd>like</dd></div></dl></details>
+<div class="notes"><h3>Notes</h3><ul><li>Reading: <span lang="sa">प्रार्थितानर्थान्</span> A, B, C, “the things asked for”.</li></ul></div>
+</article>
+<article class="v" id="v8">
+<a class="num" href="#v8" title="Verse 8">८</a>
+<p class="mula" lang="sa">शुकत्रोटीपुटादीषद्दष्टादिक्षोः स्रवद्रसैः ।<br>प्रवहन्त्यमिताः कुल्यास्तन्मुक्ताः शर्कराङ्किताः ॥</p>
+<p class="tr">With the juices that run from a cane lightly bitten by the hollow of a parrot’s beak, countless channels flow on, let loose from it and marked with sugar.</p>
+<details class="g"><summary><span lang="sa">पदार्थाः</span> Word by word</summary><dl><div><dt lang="sa">शुक-त्रोटी-पुटात्</dt><dd>by the hollow of a parrot’s beak</dd></div><div><dt lang="sa">ईषत्-दष्टात्</dt><dd>lightly bitten</dd></div><div><dt lang="sa">इक्षोः</dt><dd>from a cane</dd></div><div><dt lang="sa">स्रवत्-रसैः</dt><dd>with the flowing juices</dd></div><div><dt lang="sa">प्रवहन्ति</dt><dd>flow on</dd></div><div><dt lang="sa">अमिताः</dt><dd>countless</dd></div><div><dt lang="sa">कुल्याः</dt><dd>channels</dd></div><div><dt lang="sa">तत्-मुक्ताः</dt><dd>released from it</dd></div><div><dt lang="sa">शर्करा-अङ्किताः</dt><dd>marked with sugar</dd></div></dl></details>
+<div class="notes"><h3>Notes</h3><ul><li>The edition prints °<span lang="sa">दष्टदिक्षोः</span>, which gives no sense. The text here is corrected to °<span lang="sa">दष्टादिक्षोः</span>, “from a bitten cane”.</li></ul></div>
+</article>
+<article class="v" id="v9">
+<a class="num" href="#v9" title="Verse 9">९</a>
+<p class="mula" lang="sa">घटोध्न्यो धेनवो यत्र कामदोग्ध्र्यस्तनूभृताम् ।<br>काश्मीरजन्मनः स्थानं मृगनाभेर्निवासभूः ॥</p>
+<p class="tr">There the cows, with udders like jars, give living beings all they desire. It is the place where saffron is born, and the home of musk.</p>
+<details class="g"><summary><span lang="sa">पदार्थाः</span> Word by word</summary><dl><div><dt lang="sa">घट-ऊध्न्यः</dt><dd>with udders like jars</dd></div><div><dt lang="sa">धेनवः</dt><dd>cows</dd></div><div><dt lang="sa">यत्र</dt><dd>where</dd></div><div><dt lang="sa">काम-दोग्ध्र्यः</dt><dd>yielding desires</dd></div><div><dt lang="sa">तनू-भृताम्</dt><dd>to embodied beings</dd></div><div><dt lang="sa">काश्मीर-जन्मनः</dt><dd>of saffron</dd></div><div><dt lang="sa">स्थानम्</dt><dd>the place</dd></div><div><dt lang="sa">मृग-नाभेः</dt><dd>of musk</dd></div><div><dt lang="sa">निवास-भूः</dt><dd>the dwelling ground</dd></div></dl></details>
+<div class="notes"><h3>Notes</h3><ul><li>Reading: the edition prints <span lang="sa">भृङ्ग</span>°. The text here follows <span lang="sa">मृगनाभेः</span> A, C.</li></ul></div>
+</article>
+<article class="v" id="v10">
+<a class="num" href="#v10" title="Verse 10">१०</a>
+<p class="mula" lang="sa">मनो वा मातरिश्वा वा जवेषु पतगाधिपाः ।<br>अर्वाणो वाऽथ तत्रत्या गीर्वाणाधिपवाजिनः ॥</p>
+<p class="tr">In speed the steeds of that land are the mind, or the wind, or the lords of birds, or else the horses of the king of the gods.</p>
+<details class="g"><summary><span lang="sa">पदार्थाः</span> Word by word</summary><dl><div><dt lang="sa">मनः</dt><dd>the mind</dd></div><div><dt lang="sa">वा</dt><dd>or</dd></div><div><dt lang="sa">मातरिश्वा</dt><dd>the wind</dd></div><div><dt lang="sa">वा</dt><dd>or</dd></div><div><dt lang="sa">जवेषु</dt><dd>in speed</dd></div><div><dt lang="sa">पतग-अधिपाः</dt><dd>lords of birds, Garuḍas</dd></div><div><dt lang="sa">अर्वाणः</dt><dd>steeds</dd></div><div><dt lang="sa">वा अथ</dt><dd>or else</dd></div><div><dt lang="sa">तत्रत्याः</dt><dd>of that place</dd></div><div><dt lang="sa">गीर्वाण-अधिप-वाजिनः</dt><dd>horses of the king of the gods, Indra</dd></div></dl></details>
+<div class="notes"><h3>Notes</h3><ul><li>Reading: the edition prints <span lang="sa">जनेषु</span>, “among the people”. The text here follows <span lang="sa">जवेषु</span> A, C.</li></ul></div>
+</article>
+<article class="v" id="v11">
+<a class="num" href="#v11" title="Verse 11">११</a>
+<p class="mula" lang="sa">मदावलाश्चतुर्दन्ताः सुरेशगजवंशजाः ।<br>अभितः कुम्भयोरन्तर्मौक्तिकैः समलङ्कृताः ॥</p>
+<p class="tr">Its rutting elephants have four tusks and come of the line of the elephant of the king of the gods, adorned on both sides with the pearls inside their temples.</p>
+<details class="g"><summary><span lang="sa">पदार्थाः</span> Word by word</summary><dl><div><dt lang="sa">मद-आवलाः</dt><dd>rutting elephants</dd></div><div><dt lang="sa">चतुर्-दन्ताः</dt><dd>four-tusked</dd></div><div><dt lang="sa">सुर-ईश-गज-वंश-जाः</dt><dd>born of the line of the elephant of the king of the gods</dd></div><div><dt lang="sa">अभितः</dt><dd>on both sides</dd></div><div><dt lang="sa">कुम्भयोः अन्तः</dt><dd>within the temples</dd></div><div><dt lang="sa">मौक्तिकैः</dt><dd>with pearls</dd></div><div><dt lang="sa">समलङ्कृताः</dt><dd>adorned</dd></div></dl></details>
+<div class="notes"><h3>Notes</h3><ul><li>Pearls are said to form in the temples of great elephants. Airāvata, Indra’s elephant, has four tusks.</li></ul></div>
+</article>
+<article class="v" id="v12">
+<a class="num" href="#v12" title="Verse 12">१२</a>
+<p class="mula" lang="sa">सुधाधवलितैः सौधैर्हसन्तं द्यामिव स्थितम् ।<br>अभ्यर्णप्रसरत्सु प्रातरङ्गकलिताप्लवैः ॥</p>
+<p class="tr">[He saw a city] that with its mansions white with plaster seemed to be laughing at the sky. Breezes that bathed in the waves of the Siprā flowing near by,</p>
+<details class="g"><summary><span lang="sa">पदार्थाः</span> Word by word</summary><dl><div><dt lang="sa">सुधा-धवलितैः</dt><dd>whitened with plaster</dd></div><div><dt lang="sa">सौधैः</dt><dd>with mansions</dd></div><div><dt lang="sa">हसन्तम्</dt><dd>laughing at</dd></div><div><dt lang="sa">द्याम्</dt><dd>the sky</dd></div><div><dt lang="sa">इव</dt><dd>as if</dd></div><div><dt lang="sa">स्थितम्</dt><dd>standing</dd></div><div><dt lang="sa">अभ्यर्ण-प्रसरत्-सृप्रा-तरङ्ग-कलित-आप्लवैः</dt><dd>who had taken a bath in the waves of the Siprā flowing near</dd></div></dl></details>
+<div class="notes"><h3>Notes</h3><ul><li>Reading: for <span lang="sa">सृप्रा</span> A seems to have <span lang="sa">छिप्रा</span>, “the swift one”. If this is the Siprā, it flows at Ujjayinī and not in Kashmir.</li></ul></div>
+</article>
+<article class="v" id="v13">
+<a class="num" href="#v13" title="Verse 13">१३</a>
+<p class="mula" lang="sa">कल्हारकलिकामोदकषायितदिगन्तरैः ।<br>तत्रत्यविस्मयालोकादिव मन्थरगामिभिः ॥</p>
+<p class="tr">that scented the spaces of the sky with the fragrance of water-lily buds, and went slowly, as if from gazing at the wonders of the place,</p>
+<details class="g"><summary><span lang="sa">पदार्थाः</span> Word by word</summary><dl><div><dt lang="sa">कल्हार-कलिका-आमोद-कषायित-दिक्-अन्तरैः</dt><dd>who scented the spaces of the quarters with the fragrance of white water-lily buds</dd></div><div><dt lang="sa">तत्रत्य-विस्मय-आलोकात्</dt><dd>from looking at the wonders of the place</dd></div><div><dt lang="sa">इव</dt><dd>as if</dd></div><div><dt lang="sa">मन्थर-गामिभिः</dt><dd>going slowly</dd></div></dl></details>
+</article>
+<article class="v" id="v14">
+<a class="num" href="#v14" title="Verse 14">१४</a>
+<p class="mula" lang="sa">समीरैः पान्थविश्रान्तसमर्पणविचक्षणैः ।<br>समुल्लसल्लतालास्यविद्याभ्यासोचितैः श्रितम् ॥</p>
+<p class="tr">skilled in giving rest to travellers, and fit teachers for the swaying creepers in their study of the dance, served that city.</p>
+<details class="g"><summary><span lang="sa">पदार्थाः</span> Word by word</summary><dl><div><dt lang="sa">समीरैः</dt><dd>by breezes</dd></div><div><dt lang="sa">पान्थ-विश्रान्त-समर्पण-विचक्षणैः</dt><dd>skilled in giving rest to travellers</dd></div><div><dt lang="sa">समुल्लसत्-लता-लास्य-विद्या-अभ्यास-उचितैः</dt><dd>fit for the practice of the art of dance by the swaying creepers</dd></div><div><dt lang="sa">श्रितम्</dt><dd>resorted to</dd></div></dl></details>
+<div class="notes"><h3>Notes</h3><ul><li>Reading: the edition prints <span lang="sa">श्रियम्</span>, “beauty”. The text here follows <span lang="sa">श्रितम्</span> A, B, C.</li></ul></div>
+</article>
+<article class="v" id="v15">
+<a class="num" href="#v15" title="Verse 15">१५</a>
+<p class="mula" lang="sa">विज्वलद्बिन्दुराख्यातं पुरमाप स देशिकः ।<br>पप्रच्छैकं द्विजं तत्र तद्गेहं गन्तुमुन्मनाः ॥</p>
+<p class="tr">This city, known as Vijvaladbindu, the teacher reached; and wishing to go to the man’s house, he asked a brahmin there:</p>
+<details class="g"><summary><span lang="sa">पदार्थाः</span> Word by word</summary><dl><div><dt lang="sa">विज्वलद्बिन्दुः</dt><dd>Vijvaladbindu, “blazing drop”</dd></div><div><dt lang="sa">आख्यातम्</dt><dd>known as</dd></div><div><dt lang="sa">पुरम्</dt><dd>the city</dd></div><div><dt lang="sa">आप</dt><dd>reached</dd></div><div><dt lang="sa">सः</dt><dd>that</dd></div><div><dt lang="sa">देशिकः</dt><dd>teacher</dd></div><div><dt lang="sa">पप्रच्छ</dt><dd>asked</dd></div><div><dt lang="sa">एकम्</dt><dd>one</dd></div><div><dt lang="sa">द्विजम्</dt><dd>brahmin</dd></div><div><dt lang="sa">तत्र</dt><dd>there</dd></div><div><dt lang="sa">तत्-गेहम्</dt><dd>to his house</dd></div><div><dt lang="sa">गन्तुम्</dt><dd>to go</dd></div><div><dt lang="sa">उन्मनाः</dt><dd>eager</dd></div></dl></details>
+<div class="notes"><h3>Notes</h3><ul><li>The form of the name is uncertain. A has <span lang="sa">उज्ज्वल</span>°, “Ujjvaladbindu”.</li></ul></div>
+</article>
+<article class="v" id="v16">
+<a class="num" href="#v16" title="Verse 16">१६</a>
+<p class="mula" lang="sa">क्व वा मण्डनमिश्रस्य वर्तते सद्म विस्तृतम् ।<br>तमुवाच स विप्रोऽपि देशिकेन्द्रमनन्यधीः ॥</p>
+<p class="tr">“Where is the wide mansion of Maṇḍanamiśra?” And that brahmin, with undivided mind, said to the lord of teachers:</p>
+<details class="g"><summary><span lang="sa">पदार्थाः</span> Word by word</summary><dl><div><dt lang="sa">क्व वा</dt><dd>where</dd></div><div><dt lang="sa">मण्डनमिश्रस्य</dt><dd>of Maṇḍanamiśra</dd></div><div><dt lang="sa">वर्तते</dt><dd>is</dd></div><div><dt lang="sa">सद्म</dt><dd>the mansion</dd></div><div><dt lang="sa">विस्तृतम्</dt><dd>wide</dd></div><div><dt lang="sa">तम्</dt><dd>to him</dd></div><div><dt lang="sa">उवाच</dt><dd>said</dd></div><div><dt lang="sa">सः</dt><dd>that</dd></div><div><dt lang="sa">विप्रः अपि</dt><dd>brahmin</dd></div><div><dt lang="sa">देशिक-इन्द्रम्</dt><dd>to the lord of teachers</dd></div><div><dt lang="sa">अनन्य-धीः</dt><dd>with undivided mind</dd></div></dl></details>
+</article>
+<article class="v" id="v17">
+<a class="num" href="#v17" title="Verse 17">१७</a>
+<p class="mula" lang="sa">शृणु तत्सद्मविस्तारं श्रीमन् शङ्करदेशिक ।<br>विद्यालयमिति ख्यातं तालद्रुमसमुच्छ्रितम् ॥</p>
+<p class="tr">“Hear the extent of that mansion, revered teacher Śaṅkara. It is called the Vidyālaya, the House of Learning, and it rises as high as a palm tree.</p>
+<details class="g"><summary><span lang="sa">पदार्थाः</span> Word by word</summary><dl><div><dt lang="sa">शृणु</dt><dd>hear</dd></div><div><dt lang="sa">तत्-सद्म-विस्तारम्</dt><dd>the extent of his mansion</dd></div><div><dt lang="sa">श्रीमन्</dt><dd>O revered</dd></div><div><dt lang="sa">शङ्कर-देशिक</dt><dd>teacher Śaṅkara</dd></div><div><dt lang="sa">विद्यालयम् इति</dt><dd>as “the House of Learning”</dd></div><div><dt lang="sa">ख्यातम्</dt><dd>known</dd></div><div><dt lang="sa">ताल-द्रुम-समुच्छ्रितम्</dt><dd>high as a palm tree</dd></div></dl></details>
+</article>
+<article class="v" id="v18">
+<a class="num" href="#v18" title="Verse 18">१८</a>
+<p class="mula" lang="sa">प्राकारतोरणाकीर्णशिलास्तम्भशतावृतम् ।<br>गर्भागारेश्वरागारशय्यागारसमुज्ज्वलम् ॥</p>
+<p class="tr">“It is ringed with hundreds of stone pillars set among walls and gateways, and bright with inner rooms, shrine-rooms and bedchambers.</p>
+<details class="g"><summary><span lang="sa">पदार्थाः</span> Word by word</summary><dl><div><dt lang="sa">प्राकार-तोरण-आकीर्ण-शिला-स्तम्भ-शत-आवृतम्</dt><dd>surrounded by hundreds of stone pillars, filled with walls and gateways</dd></div><div><dt lang="sa">गर्भ-आगार-ईश्वर-आगार-शय्या-आगार-समुज्ज्वलम्</dt><dd>bright with inner rooms, rooms of the Lord and bedchambers</dd></div></dl></details>
+</article>
+<article class="v" id="v19">
+<a class="num" href="#v19" title="Verse 19">१९</a>
+<p class="mula" lang="sa">तत्पुरः पाठशालाभिर्विशालाभिः समन्वितम् ।<br>वितर्दिकां विनिर्माय दशहस्तसमुन्नताम् ॥</p>
+<p class="tr">“In front it has wide lecture halls. He has had a platform made there, ten hands high,</p>
+<details class="g"><summary><span lang="sa">पदार्थाः</span> Word by word</summary><dl><div><dt lang="sa">तत्-पुरः</dt><dd>in front of it</dd></div><div><dt lang="sa">पाठशालाभिः</dt><dd>with halls for study</dd></div><div><dt lang="sa">विशालाभिः</dt><dd>wide</dd></div><div><dt lang="sa">समन्वितम्</dt><dd>furnished</dd></div><div><dt lang="sa">वितर्दिकाम्</dt><dd>a platform</dd></div><div><dt lang="sa">विनिर्माय</dt><dd>having had made</dd></div><div><dt lang="sa">दश-हस्त-समुन्नताम्</dt><dd>ten hands high</dd></div></dl></details>
+</article>
+<article class="v" id="v20">
+<a class="num" href="#v20" title="Verse 20">२०</a>
+<p class="mula" lang="sa">तत्राऽध्यस्य स्वयं शिष्यानध्यापयति नित्यशः ।<br>आगारोभयतो वीथ्यौ विनिर्मायाऽतिशोभने ॥</p>
+<p class="tr">“and sits on it, and himself teaches his pupils every day. On the two sides of the house he has made two streets of great beauty,</p>
+<details class="g"><summary><span lang="sa">पदार्थाः</span> Word by word</summary><dl><div><dt lang="sa">तत्र</dt><dd>there</dd></div><div><dt lang="sa">अध्यस्य</dt><dd>having sat</dd></div><div><dt lang="sa">स्वयम्</dt><dd>himself</dd></div><div><dt lang="sa">शिष्यान्</dt><dd>pupils</dd></div><div><dt lang="sa">अध्यापयति</dt><dd>teaches</dd></div><div><dt lang="sa">नित्यशः</dt><dd>every day</dd></div><div><dt lang="sa">आगार-उभयतः</dt><dd>on both sides of the house</dd></div><div><dt lang="sa">वीथ्यौ</dt><dd>two streets</dd></div><div><dt lang="sa">विनिर्माय</dt><dd>having made</dd></div><div><dt lang="sa">अति-शोभने</dt><dd>very beautiful</dd></div></dl></details>
+</article>
+<article class="v" id="v21">
+<a class="num" href="#v21" title="Verse 21">२१</a>
+<p class="mula" lang="sa">तद्द्वारेषु च सर्वत्र पाठयित्वा श्रुतीरपि ।<br>तदङ्गान्यपि साङ्गानि पुराणान्यखिलान्यपि ॥</p>
+<p class="tr">“and at their doors, everywhere, he has had [birds] taught the Vedas, with their limbs and the limbs of those, and all the Purāṇas.</p>
+<details class="g"><summary><span lang="sa">पदार्थाः</span> Word by word</summary><dl><div><dt lang="sa">तत्-द्वारेषु</dt><dd>at their doors</dd></div><div><dt lang="sa">च</dt><dd>and</dd></div><div><dt lang="sa">सर्वत्र</dt><dd>everywhere</dd></div><div><dt lang="sa">पाठयित्वा</dt><dd>having had taught</dd></div><div><dt lang="sa">श्रुतीः अपि</dt><dd>the Vedas</dd></div><div><dt lang="sa">तत्-अङ्गानि अपि</dt><dd>their limbs too</dd></div><div><dt lang="sa">स-अङ्गानि</dt><dd>with [their own] limbs</dd></div><div><dt lang="sa">पुराणानि</dt><dd>the Purāṇas</dd></div><div><dt lang="sa">अखिलानि अपि</dt><dd>all</dd></div></dl></details>
+</article>
+<article class="v" id="v22">
+<a class="num" href="#v22" title="Verse 22">२२</a>
+<p class="mula" lang="sa">पञ्जरेष्वभितो बद्धाः प्रबुद्धा इव सर्वतः ।<br>शुकशारीमुखा यत्र तन्वते ननु वाङ्मुखम् ॥</p>
+<p class="tr">“There parrots, mynahs and others, kept in cages all about, like minds awakened carry on their discussions on every side.</p>
+<details class="g"><summary><span lang="sa">पदार्थाः</span> Word by word</summary><dl><div><dt lang="sa">पञ्जरेषु</dt><dd>in cages</dd></div><div><dt lang="sa">अभितः</dt><dd>all about</dd></div><div><dt lang="sa">बद्धाः</dt><dd>kept</dd></div><div><dt lang="sa">प्रबुद्धाः इव</dt><dd>as if awakened</dd></div><div><dt lang="sa">सर्वतः</dt><dd>on every side</dd></div><div><dt lang="sa">शुक-शारी-मुखाः</dt><dd>parrots, mynahs and others</dd></div><div><dt lang="sa">यत्र</dt><dd>where</dd></div><div><dt lang="sa">तन्वते</dt><dd>carry on</dd></div><div><dt lang="sa">ननु</dt><dd>surely</dd></div><div><dt lang="sa">वाङ्मुखम्</dt><dd>discussion, the opening of a speech</dd></div></dl></details>
+</article>
+<article class="v" id="v23">
+<a class="num" href="#v23" title="Verse 23">२३</a>
+<p class="mula" lang="sa">यद्वीथिकाद्वारनिबद्धकीरै-<br>रारादधिष्ठाय परस्परेण ।<br>विधीयते शास्त्रकथाप्रसङ्गः<br>जानीहि तन्मण्डनमिश्रसद्म ॥</p>
+<p class="tr">“Where the parrots kept at the doors of the street sit near by and carry on a talk about the sciences with one another, know that to be Maṇḍanamiśra’s mansion.</p>
+<details class="g"><summary><span lang="sa">पदार्थाः</span> Word by word</summary><dl><div><dt lang="sa">यत्-वीथिका-द्वार-निबद्ध-कीरैः</dt><dd>by the parrots kept at the doors of whose street</dd></div><div><dt lang="sa">आरात्</dt><dd>near</dd></div><div><dt lang="sa">अधिष्ठाय</dt><dd>having sat</dd></div><div><dt lang="sa">परस्परेण</dt><dd>with one another</dd></div><div><dt lang="sa">विधीयते</dt><dd>is carried on</dd></div><div><dt lang="sa">शास्त्र-कथा-प्रसङ्गः</dt><dd>a talk about the sciences</dd></div><div><dt lang="sa">जानीहि</dt><dd>know</dd></div><div><dt lang="sa">तत्</dt><dd>that</dd></div><div><dt lang="sa">मण्डनमिश्र-सद्म</dt><dd>Maṇḍanamiśra’s mansion</dd></div></dl></details>
+<div class="notes"><h3>Notes</h3><ul><li>The answer of the water-carriers in <a href="chapter_08.html#v6" title="Mādhava’s Śaṅkaradigvijaya">SD 8.6–8</a> has the same refrain; there the hen parrots debate the questions themselves.</li></ul></div>
+</article>
+<article class="v" id="v24">
+<a class="num" href="#v24" title="Verse 24">२४</a>
+<p class="mula" lang="sa">पातञ्जले निर्मलकापिले च<br>सूत्रेषु वा जैमिनिनिर्मितेषु ।<br>कीरैरजस्रं क्रियते प्रसङ्गः<br>जानीहि तन्मण्डनमिश्रवेश्म ॥</p>
+<p class="tr">“Where the parrots talk without pause of Patañjali’s teaching, or the pure teaching of Kapila, or the Sūtras made by Jaimini, know that to be Maṇḍanamiśra’s dwelling.</p>
+<details class="g"><summary><span lang="sa">पदार्थाः</span> Word by word</summary><dl><div><dt lang="sa">पातञ्जले</dt><dd>on Patañjali’s [work]</dd></div><div><dt lang="sa">निर्मल-कापिले</dt><dd>on the pure [work] of Kapila</dd></div><div><dt lang="sa">च</dt><dd>and</dd></div><div><dt lang="sa">सूत्रेषु</dt><dd>on the Sūtras</dd></div><div><dt lang="sa">वा</dt><dd>or</dd></div><div><dt lang="sa">जैमिनि-निर्मितेषु</dt><dd>made by Jaimini</dd></div><div><dt lang="sa">कीरैः</dt><dd>by parrots</dd></div><div><dt lang="sa">अजस्रम्</dt><dd>without pause</dd></div><div><dt lang="sa">क्रियते</dt><dd>is made</dd></div><div><dt lang="sa">प्रसङ्गः</dt><dd>discussion</dd></div><div><dt lang="sa">जानीहि</dt><dd>know</dd></div><div><dt lang="sa">तत्</dt><dd>that</dd></div><div><dt lang="sa">मण्डनमिश्र-वेश्म</dt><dd>Maṇḍanamiśra’s dwelling</dd></div></dl></details>
+</article>
+<article class="v" id="v25">
+<a class="num" href="#v25" title="Verse 25">२५</a>
+<p class="mula" lang="sa">गायन्ति सामानि च यत्र शार्यः<br>स्तुवन्ति कीरा यजुषा ऋचाऽपि ।<br>परस्परं सस्वरमादरेण<br>जानीहि तन्मण्डनमिश्रधाम ॥</p>
+<p class="tr">“Where the mynahs sing the <i>sāman</i> chants, and the parrots give praise with <i>yajus</i> and <i>ṛc</i>, to one another, with the accents and with reverence, know that to be Maṇḍanamiśra’s house.</p>
+<details class="g"><summary><span lang="sa">पदार्थाः</span> Word by word</summary><dl><div><dt lang="sa">गायन्ति</dt><dd>sing</dd></div><div><dt lang="sa">सामानि</dt><dd>the <i>sāman</i> chants</dd></div><div><dt lang="sa">च</dt><dd>and</dd></div><div><dt lang="sa">यत्र</dt><dd>where</dd></div><div><dt lang="sa">शार्यः</dt><dd>mynahs</dd></div><div><dt lang="sa">स्तुवन्ति</dt><dd>praise</dd></div><div><dt lang="sa">कीराः</dt><dd>parrots</dd></div><div><dt lang="sa">यजुषा</dt><dd>with the <i>yajus</i></dd></div><div><dt lang="sa">ऋचा अपि</dt><dd>and with the <i>ṛc</i></dd></div><div><dt lang="sa">परस्परम्</dt><dd>to one another</dd></div><div><dt lang="sa">स-स्वरम्</dt><dd>with accents</dd></div><div><dt lang="sa">आदरेण</dt><dd>with reverence</dd></div><div><dt lang="sa">जानीहि</dt><dd>know</dd></div><div><dt lang="sa">तत्</dt><dd>that</dd></div><div><dt lang="sa">मण्डनमिश्र-धाम</dt><dd>Maṇḍanamiśra’s house</dd></div></dl></details>
+<div class="notes"><h3>Notes</h3><ul><li>Reading: <span lang="sa">सुस्वर</span>° B, C, “in a good tone”.</li></ul></div>
+</article>
+<article class="v" id="v26">
+<a class="num" href="#v26" title="Verse 26">२६</a>
+<p class="mula" lang="sa">काव्यानि दिव्यानि पठन्ति यत्र<br>शुकाङ्गनाः काञ्चनपञ्जरस्थाः ।<br>सद्धर्मशास्त्राणि समन्ततोऽपि<br>जानीहि तन्मण्डनमिश्रसद्म ॥</p>
+<p class="tr">“Where hen parrots in golden cages recite heavenly poems, and the good books of law, on every side, know that to be Maṇḍanamiśra’s mansion.</p>
+<details class="g"><summary><span lang="sa">पदार्थाः</span> Word by word</summary><dl><div><dt lang="sa">काव्यानि</dt><dd>poems</dd></div><div><dt lang="sa">दिव्यानि</dt><dd>heavenly</dd></div><div><dt lang="sa">पठन्ति</dt><dd>recite</dd></div><div><dt lang="sa">यत्र</dt><dd>where</dd></div><div><dt lang="sa">शुक-अङ्गनाः</dt><dd>hen parrots</dd></div><div><dt lang="sa">काञ्चन-पञ्जर-स्थाः</dt><dd>in golden cages</dd></div><div><dt lang="sa">सत्-धर्म-शास्त्राणि</dt><dd>good books of law</dd></div><div><dt lang="sa">समन्ततः अपि</dt><dd>on every side</dd></div><div><dt lang="sa">जानीहि</dt><dd>know</dd></div><div><dt lang="sa">तत्</dt><dd>that</dd></div><div><dt lang="sa">मण्डनमिश्र-सद्म</dt><dd>Maṇḍanamiśra’s mansion</dd></div></dl></details>
+</article>
+<article class="v" id="v27">
+<a class="num" href="#v27" title="Verse 27">२७</a>
+<p class="mula" lang="sa">कर्मैव केचित्कथयन्ति सत्यम्<br>तत्पूर्वपक्षं च परे नयन्ति ।<br>यद्वीथिकाद्वारनिबद्धकीराः<br>जानीहि तन्मण्डनमिश्रसद्म ॥</p>
+<p class="tr">“Where, of the parrots kept at the doors of the street, some say that action alone is true, and others bring the case against it, know that to be Maṇḍanamiśra’s mansion.”</p>
+<details class="g"><summary><span lang="sa">पदार्थाः</span> Word by word</summary><dl><div><dt lang="sa">कर्म एव</dt><dd>action alone</dd></div><div><dt lang="sa">केचित्</dt><dd>some</dd></div><div><dt lang="sa">कथयन्ति</dt><dd>say</dd></div><div><dt lang="sa">सत्यम्</dt><dd>true</dd></div><div><dt lang="sa">तत्-पूर्व-पक्षम्</dt><dd>the opposing case to that</dd></div><div><dt lang="sa">च</dt><dd>and</dd></div><div><dt lang="sa">परे</dt><dd>others</dd></div><div><dt lang="sa">नयन्ति</dt><dd>bring</dd></div><div><dt lang="sa">यत्-वीथिका-द्वार-निबद्ध-कीराः</dt><dd>the parrots kept at the doors of whose street</dd></div><div><dt lang="sa">जानीहि</dt><dd>know</dd></div><div><dt lang="sa">तत्</dt><dd>that</dd></div><div><dt lang="sa">मण्डनमिश्र-सद्म</dt><dd>Maṇḍanamiśra’s mansion</dd></div></dl></details>
+</article>
+<article class="v" id="v28">
+<a class="num" href="#v28" title="Verse 28">२८</a>
+<p class="mula" lang="sa">इत्थमुक्तो द्विजेनाऽथ श्रीमद्देशिकपुङ्गवः ।<br>जगाम तद्गृहद्वारं लक्ष्मणा तेन लक्षितम् ॥</p>
+<p class="tr">So told by the brahmin, the great and revered teacher went to the door of that house, marked out by that sign.</p>
+<details class="g"><summary><span lang="sa">पदार्थाः</span> Word by word</summary><dl><div><dt lang="sa">इत्थम्</dt><dd>thus</dd></div><div><dt lang="sa">उक्तः</dt><dd>told</dd></div><div><dt lang="sa">द्विजेन</dt><dd>by the brahmin</dd></div><div><dt lang="sa">अथ</dt><dd>then</dd></div><div><dt lang="sa">श्रीमत्-देशिक-पुङ्गवः</dt><dd>the great and revered teacher</dd></div><div><dt lang="sa">जगाम</dt><dd>went</dd></div><div><dt lang="sa">तत्-गृह-द्वारम्</dt><dd>to the door of his house</dd></div><div><dt lang="sa">लक्ष्मणा</dt><dd>by the sign</dd></div><div><dt lang="sa">तेन</dt><dd>that</dd></div><div><dt lang="sa">लक्षितम्</dt><dd>marked</dd></div></dl></details>
+</article>
+<article class="v" id="v29">
+<a class="num" href="#v29" title="Verse 29">२९</a>
+<p class="mula" lang="sa">तस्मिन्नेव दिने तस्य सद्मन्यासीत्तु पैतृकम् ।<br>ब्राह्मणार्थं मुनिं व्यासं पितृस्थाने निवेश्य च ॥</p>
+<p class="tr">On that very day there was a rite for the fathers in Maṇḍana’s house. To serve as the brahmin he had seated the sage Vyāsa in the place of the fathers;</p>
+<details class="g"><summary><span lang="sa">पदार्थाः</span> Word by word</summary><dl><div><dt lang="sa">तस्मिन् एव</dt><dd>on that very</dd></div><div><dt lang="sa">दिने</dt><dd>day</dd></div><div><dt lang="sa">तस्य</dt><dd>his</dd></div><div><dt lang="sa">सद्मनि</dt><dd>in the house</dd></div><div><dt lang="sa">आसीत्</dt><dd>there was</dd></div><div><dt lang="sa">तु</dt><dd>now</dd></div><div><dt lang="sa">पैतृकम्</dt><dd>a rite for the fathers</dd></div><div><dt lang="sa">ब्राह्मण-अर्थम्</dt><dd>to serve as the brahmin</dd></div><div><dt lang="sa">मुनिम्</dt><dd>the sage</dd></div><div><dt lang="sa">व्यासम्</dt><dd>Vyāsa</dd></div><div><dt lang="sa">पितृ-स्थाने</dt><dd>in the place of the fathers</dd></div><div><dt lang="sa">निवेश्य</dt><dd>having seated</dd></div><div><dt lang="sa">च</dt><dd>and</dd></div></dl></details>
+<div class="notes"><h3>Notes</h3><ul><li>Vyāsa is at the rite in <a href="chapter_08.html#v12" title="Mādhava’s Śaṅkaradigvijaya">SD 8.12</a> too, with Jaimini beside him.</li></ul></div>
+</article>
+<article class="v" id="v30">
+<a class="num" href="#v30" title="Verse 30">३०</a>
+<p class="mula" lang="sa">तत्सदृग्द्विजदौर्गत्याद्विश्वेदेवस्थले पुनः ।<br>लक्ष्मीनारायणाभिख्यं शालिग्रामं निवेश्य च ॥</p>
+<p class="tr">and in the place of the Viśvedevas, since it is hard to find a brahmin equal to him, he had set a <i>śālagrāma</i> stone called Lakṣmīnārāyaṇa.</p>
+<details class="g"><summary><span lang="sa">पदार्थाः</span> Word by word</summary><dl><div><dt lang="sa">तत्-सदृक्-द्विज-दौर्गत्यात्</dt><dd>from the want of a brahmin equal to him</dd></div><div><dt lang="sa">विश्वेदेव-स्थले</dt><dd>in the place of the Viśvedevas</dd></div><div><dt lang="sa">पुनः</dt><dd>again</dd></div><div><dt lang="sa">लक्ष्मीनारायण-अभिख्यम्</dt><dd>called Lakṣmīnārāyaṇa</dd></div><div><dt lang="sa">शालिग्रामम्</dt><dd>a <i>śālagrāma</i> stone</dd></div><div><dt lang="sa">निवेश्य</dt><dd>having set</dd></div><div><dt lang="sa">च</dt><dd>and</dd></div></dl></details>
+<div class="notes"><h3>Notes</h3><ul><li>At a <i>śrāddha</i> brahmins are seated to stand for the fathers and for the Viśvedevas, the “All-gods”. A <i>śālagrāma</i> is a sacred stone of Viṣṇu.</li></ul></div>
+</article>
+<article class="v" id="v31">
+<a class="num" href="#v31" title="Verse 31">३१</a>
+<p class="mula" lang="sa">कवाटं सुस्थिरं बद्ध्वा मध्याह्ने समवस्थितः ।<br>शङ्कराचार्यवर्योऽपि पश्यन् द्वारं कृतार्गलम् ॥</p>
+<p class="tr">He had shut the door fast, and stood ready at midday. And the excellent Śaṅkarācārya saw the door with its bolt drawn.</p>
+<details class="g"><summary><span lang="sa">पदार्थाः</span> Word by word</summary><dl><div><dt lang="sa">कवाटम्</dt><dd>the door</dd></div><div><dt lang="sa">सु-स्थिरम्</dt><dd>very firmly</dd></div><div><dt lang="sa">बद्ध्वा</dt><dd>having fastened</dd></div><div><dt lang="sa">मध्याह्ने</dt><dd>at midday</dd></div><div><dt lang="sa">समवस्थितः</dt><dd>stood</dd></div><div><dt lang="sa">शङ्कराचार्य-वर्यः अपि</dt><dd>and the excellent Śaṅkarācārya</dd></div><div><dt lang="sa">पश्यन्</dt><dd>seeing</dd></div><div><dt lang="sa">द्वारम्</dt><dd>the door</dd></div><div><dt lang="sa">कृत-अर्गलम्</dt><dd>bolted</dd></div></dl></details>
+</article>
+<article class="v" id="v32">
+<a class="num" href="#v32" title="Verse 32">३२</a>
+<p class="mula" lang="sa">पादुकाघुटिकासिद्धिमुखाः सर्वाश्च सिद्धयः ।<br>विन्यस्ता हस्त एवाऽस्य देशिकेन्द्रस्य धीमतः ॥</p>
+<p class="tr">All the powers, those of the sandals and the pellet and the rest, lie placed in the very hand of this wise lord of teachers.</p>
+<details class="g"><summary><span lang="sa">पदार्थाः</span> Word by word</summary><dl><div><dt lang="sa">पादुका-घुटिका-सिद्धि-मुखाः</dt><dd>beginning with the powers of the sandals and the pellet</dd></div><div><dt lang="sa">सर्वाः</dt><dd>all</dd></div><div><dt lang="sa">च</dt><dd>and</dd></div><div><dt lang="sa">सिद्धयः</dt><dd>powers</dd></div><div><dt lang="sa">विन्यस्ताः</dt><dd>placed</dd></div><div><dt lang="sa">हस्ते एव</dt><dd>in the very hand</dd></div><div><dt lang="sa">अस्य</dt><dd>of this</dd></div><div><dt lang="sa">देशिक-इन्द्रस्य</dt><dd>lord of teachers</dd></div><div><dt lang="sa">धीमतः</dt><dd>wise</dd></div></dl></details>
+<div class="notes"><h3>Notes</h3><ul><li>The magic sandals carry their wearer through the air; the pellet, held in the mouth, makes one unseen.</li></ul></div>
+</article>
+<article class="v" id="v33">
+<a class="num" href="#v33" title="Verse 33">३३</a>
+<p class="mula" lang="sa">पद्मपादमुखान् शिष्यान् संस्थाप्य बहिरेव सः ।<br>जवाद्गगनमार्गेण न्यविक्षत्तद्गृहाङ्गणम् ॥</p>
+<p class="tr">He left Padmapāda and the other pupils outside, and swiftly, by the way of the sky, came into the courtyard of the house.</p>
+<details class="g"><summary><span lang="sa">पदार्थाः</span> Word by word</summary><dl><div><dt lang="sa">पद्मपाद-मुखान्</dt><dd>Padmapāda and the others</dd></div><div><dt lang="sa">शिष्यान्</dt><dd>pupils</dd></div><div><dt lang="sa">संस्थाप्य</dt><dd>having stationed</dd></div><div><dt lang="sa">बहिः एव</dt><dd>outside</dd></div><div><dt lang="sa">सः</dt><dd>he</dd></div><div><dt lang="sa">जवात्</dt><dd>swiftly</dd></div><div><dt lang="sa">गगन-मार्गेण</dt><dd>by the way of the sky</dd></div><div><dt lang="sa">न्यविक्षत्</dt><dd>entered</dd></div><div><dt lang="sa">तत्-गृह-अङ्गणम्</dt><dd>the courtyard of his house</dd></div></dl></details>
+</article>
+<article class="v" id="v34">
+<a class="num" href="#v34" title="Verse 34">३४</a>
+<p class="mula" lang="sa">तदा मण्डनमिश्रोऽपि विप्रपादार्चनोद्यतः ।<br>पाराशर्यं पितृस्थाने निवेश्याऽथ निवृत्य सः ॥</p>
+<p class="tr">Maṇḍanamiśra was then busy with the worship of the brahmins’ feet. He had seated Parāśara’s son in the fathers’ place, and turned round;</p>
+<details class="g"><summary><span lang="sa">पदार्थाः</span> Word by word</summary><dl><div><dt lang="sa">तदा</dt><dd>then</dd></div><div><dt lang="sa">मण्डनमिश्रः अपि</dt><dd>Maṇḍanamiśra too</dd></div><div><dt lang="sa">विप्र-पाद-अर्चन-उद्यतः</dt><dd>busy with the worship of the brahmins’ feet</dd></div><div><dt lang="sa">पाराशर्यम्</dt><dd>Parāśara’s son, Vyāsa</dd></div><div><dt lang="sa">पितृ-स्थाने</dt><dd>in the place of the fathers</dd></div><div><dt lang="sa">निवेश्य</dt><dd>having seated</dd></div><div><dt lang="sa">अथ</dt><dd>then</dd></div><div><dt lang="sa">निवृत्य</dt><dd>having turned</dd></div><div><dt lang="sa">सः</dt><dd>he</dd></div></dl></details>
+</article>
+<article class="v" id="v35">
+<a class="num" href="#v35" title="Verse 35">३५</a>
+<p class="mula" lang="sa">विश्वेदेवप्रदेशे तु समासीनं यतीश्वरम् ।<br>चुकोप बहुधा दृष्ट्वा व्यासेनाऽपि निवारितः ॥</p>
+<p class="tr">and in the place of the Viśvedevas he saw a lord of ascetics seated. He was angry in many ways, though Vyāsa tried to hold him back,</p>
+<details class="g"><summary><span lang="sa">पदार्थाः</span> Word by word</summary><dl><div><dt lang="sa">विश्वेदेव-प्रदेशे</dt><dd>in the place of the Viśvedevas</dd></div><div><dt lang="sa">तु</dt><dd>but</dd></div><div><dt lang="sa">समासीनम्</dt><dd>seated</dd></div><div><dt lang="sa">यति-ईश्वरम्</dt><dd>the lord of ascetics</dd></div><div><dt lang="sa">चुकोप</dt><dd>was angry</dd></div><div><dt lang="sa">बहुधा</dt><dd>in many ways</dd></div><div><dt lang="sa">दृष्ट्वा</dt><dd>having seen</dd></div><div><dt lang="sa">व्यासेन अपि</dt><dd>even by Vyāsa</dd></div><div><dt lang="sa">निवारितः</dt><dd>held back</dd></div></dl></details>
+</article>
+<article class="v" id="v36">
+<a class="num" href="#v36" title="Verse 36">३६</a>
+<p class="mula" lang="sa">किं वा यतिन् सुरा पीता न हि श्वेतैव लक्ष्यते ।<br>कुतो मुण्डी समागास्त्वमागलादिति चाब्रवीत् ॥</p>
+<p class="tr">and he said: “Ascetic, have you drunk liquor?” “It is not yellow; it is seen to be white.” “Shaveling, where have you come from?” “From the neck up.”</p>
+<details class="g"><summary><span lang="sa">पदार्थाः</span> Word by word</summary><dl><div><dt lang="sa">किम् वा</dt><dd>what</dd></div><div><dt lang="sa">यतिन्</dt><dd>O ascetic</dd></div><div><dt lang="sa">सुरा</dt><dd>liquor</dd></div><div><dt lang="sa">पीता</dt><dd>drunk; yellow</dd></div><div><dt lang="sa">न हि</dt><dd>not</dd></div><div><dt lang="sa">श्वेता एव</dt><dd>white indeed</dd></div><div><dt lang="sa">लक्ष्यते</dt><dd>it is seen</dd></div><div><dt lang="sa">कुतः</dt><dd>from where</dd></div><div><dt lang="sa">मुण्डी</dt><dd>shaven</dd></div><div><dt lang="sa">समागाः</dt><dd>have you come</dd></div><div><dt lang="sa">त्वम्</dt><dd>you</dd></div><div><dt lang="sa">आ-गलात्</dt><dd>from the neck up</dd></div><div><dt lang="sa">इति</dt><dd>thus</dd></div><div><dt lang="sa">च</dt><dd>and</dd></div><div><dt lang="sa">अब्रवीत्</dt><dd>he said</dd></div></dl></details>
+<div class="notes"><h3>Notes</h3><ul><li>The two talk at cross purposes, as in <a href="chapter_08.html#v16" title="Mādhava’s Śaṅkaradigvijaya">SD 8.16–18</a>. <i>Pītā</i> is both “drunk” and “yellow”; “shaven, from where?” is answered as if it asked how much of him is shaven. The speakers’ turns are not marked in the text; the division here is the translator’s.</li></ul></div>
+</article>
+<article class="v" id="v37">
+<a class="num" href="#v37" title="Verse 37">३७</a>
+<p class="mula" lang="sa">किं मत्तोऽसि यतिन्मत्तो भवानेव गृहिष्वहो ।<br>किं वा त्वं जडवद्भासि देहे तद्भौतिके भवेत् ॥</p>
+<p class="tr">“Are you mad, ascetic?” “It is you who are mad, householder.” “Or do you have the look of a dullard?” “That would be in the body, made of the elements.”</p>
+<details class="g"><summary><span lang="sa">पदार्थाः</span> Word by word</summary><dl><div><dt lang="sa">किम्</dt><dd>what</dd></div><div><dt lang="sa">मत्तः</dt><dd>mad; from me</dd></div><div><dt lang="sa">असि</dt><dd>are you</dd></div><div><dt lang="sa">यतिन्</dt><dd>O ascetic</dd></div><div><dt lang="sa">मत्तः</dt><dd>mad</dd></div><div><dt lang="sa">भवान् एव</dt><dd>you yourself</dd></div><div><dt lang="sa">गृहिषु</dt><dd>among householders</dd></div><div><dt lang="sa">अहो</dt><dd>oh</dd></div><div><dt lang="sa">किम् वा</dt><dd>or what</dd></div><div><dt lang="sa">त्वम्</dt><dd>you</dd></div><div><dt lang="sa">जडवत्</dt><dd>like a dullard</dd></div><div><dt lang="sa">भासि</dt><dd>appear</dd></div><div><dt lang="sa">देहे</dt><dd>in the body</dd></div><div><dt lang="sa">तत्</dt><dd>that</dd></div><div><dt lang="sa">भौतिके</dt><dd>made of the elements</dd></div><div><dt lang="sa">भवेत्</dt><dd>would be</dd></div></dl></details>
+<div class="notes"><h3>Notes</h3><ul><li>Dullness belongs to the body, which is matter, not to the Self. A play on <i>matto</i>, “mad” and “from me”, may be meant too.</li></ul></div>
+</article>
+<article class="v" id="v38">
+<a class="num" href="#v38" title="Verse 38">३८</a>
+<p class="mula" lang="sa">निर्भाग्यस्त्वं कथं यातो यतिदूषक एव सः ।<br>किं चोरवृत्त्यैवाऽऽयातो न चोरोऽहं समागतः ॥</p>
+<p class="tr">“Luckless man, why have you come?” “The luckless man is he who reviles ascetics.” “Have you come in the way of a thief?” “I am no thief who have come.</p>
+<details class="g"><summary><span lang="sa">पदार्थाः</span> Word by word</summary><dl><div><dt lang="sa">निर्भाग्यः</dt><dd>luckless</dd></div><div><dt lang="sa">त्वम्</dt><dd>you</dd></div><div><dt lang="sa">कथम्</dt><dd>how</dd></div><div><dt lang="sa">यातः</dt><dd>come</dd></div><div><dt lang="sa">यति-दूषकः</dt><dd>the reviler of ascetics</dd></div><div><dt lang="sa">एव</dt><dd>alone</dd></div><div><dt lang="sa">सः</dt><dd>he</dd></div><div><dt lang="sa">किम्</dt><dd>what</dd></div><div><dt lang="sa">चोर-वृत्त्या एव</dt><dd>in the way of a thief</dd></div><div><dt lang="sa">आयातः</dt><dd>come</dd></div><div><dt lang="sa">न</dt><dd>not</dd></div><div><dt lang="sa">चोरः</dt><dd>a thief</dd></div><div><dt lang="sa">अहम्</dt><dd>I</dd></div><div><dt lang="sa">समागतः</dt><dd>come</dd></div></dl></details>
+</article>
+<article class="v" id="v39">
+<a class="num" href="#v39" title="Verse 39">३९</a>
+<p class="mula" lang="sa">स एव तस्करो लोके तत्त्वज्ञानविवर्जितः ।<br>संन्यासः केन ते प्रोक्तः केनैव कथितः पुरा ॥</p>
+<p class="tr">“The thief in this world is he, and he alone, who is without knowledge of the truth.” “Who taught you renunciation?” “Who was it that told of it of old?</p>
+<details class="g"><summary><span lang="sa">पदार्थाः</span> Word by word</summary><dl><div><dt lang="sa">सः एव</dt><dd>he alone</dd></div><div><dt lang="sa">तस्करः</dt><dd>a thief</dd></div><div><dt lang="sa">लोके</dt><dd>in the world</dd></div><div><dt lang="sa">तत्त्व-ज्ञान-विवर्जितः</dt><dd>without knowledge of the truth</dd></div><div><dt lang="sa">संन्यासः</dt><dd>renunciation</dd></div><div><dt lang="sa">केन</dt><dd>by whom</dd></div><div><dt lang="sa">ते</dt><dd>to you</dd></div><div><dt lang="sa">प्रोक्तः</dt><dd>taught</dd></div><div><dt lang="sa">केन एव</dt><dd>by whom indeed</dd></div><div><dt lang="sa">कथितः</dt><dd>told</dd></div><div><dt lang="sa">पुरा</dt><dd>of old</dd></div></dl></details>
+<div class="notes"><h3>Notes</h3><ul><li>The reply points, it seems, to the Veda, which itself teaches renunciation.</li></ul></div>
+</article>
+<article class="v" id="v40">
+<a class="num" href="#v40" title="Verse 40">४०</a>
+<p class="mula" lang="sa">महतीं वहतः कन्थां करे दण्डकमण्डलू ।<br>शिखायज्ञोपवीताभ्यां तव भारो भवेत्कथम् ॥</p>
+<p class="tr">“You carry a big patched robe, and a staff and water pot in your hand. How could a topknot and a sacred thread have been a load to you?”</p>
+<details class="g"><summary><span lang="sa">पदार्थाः</span> Word by word</summary><dl><div><dt lang="sa">महतीम्</dt><dd>a big</dd></div><div><dt lang="sa">वहतः</dt><dd>of you who carry</dd></div><div><dt lang="sa">कन्थाम्</dt><dd>patched robe</dd></div><div><dt lang="sa">करे</dt><dd>in the hand</dd></div><div><dt lang="sa">दण्ड-कमण्डलू</dt><dd>staff and water pot</dd></div><div><dt lang="sa">शिखा-यज्ञोपवीताभ्याम्</dt><dd>by topknot and sacred thread</dd></div><div><dt lang="sa">तव</dt><dd>to you</dd></div><div><dt lang="sa">भारः</dt><dd>a load</dd></div><div><dt lang="sa">भवेत्</dt><dd>could be</dd></div><div><dt lang="sa">कथम्</dt><dd>how</dd></div></dl></details>
+<div class="notes"><h3>Notes</h3><ul><li>Reading: <span lang="sa">भारोऽभवत्</span> A, B, C, “was there a load”. Compare <a href="chapter_08.html#v20" title="Mādhava’s Śaṅkaradigvijaya">SD 8.20–21</a>.</li></ul></div>
+</article>
+<article class="v" id="v41">
+<a class="num" href="#v41" title="Verse 41">४१</a>
+<p class="mula" lang="sa">आश्रमोचितधर्मत्वात्कन्थाऽपि ध्रियते मया ।<br>शिखायज्ञोपवीताभ्यां श्रुतेर्भारो भविष्यति ॥</p>
+<p class="tr">“I wear the patched robe too because it is the duty proper to my stage of life. By the topknot and the thread a load would fall on Śruti.”</p>
+<details class="g"><summary><span lang="sa">पदार्थाः</span> Word by word</summary><dl><div><dt lang="sa">आश्रम-उचित-धर्मत्वात्</dt><dd>because it is the duty proper to the stage of life</dd></div><div><dt lang="sa">कन्था अपि</dt><dd>the patched robe too</dd></div><div><dt lang="sa">ध्रियते</dt><dd>is worn</dd></div><div><dt lang="sa">मया</dt><dd>by me</dd></div><div><dt lang="sa">शिखा-यज्ञोपवीताभ्याम्</dt><dd>by topknot and sacred thread</dd></div><div><dt lang="sa">श्रुतेः</dt><dd>to Śruti</dd></div><div><dt lang="sa">भारः</dt><dd>a load</dd></div><div><dt lang="sa">भविष्यति</dt><dd>there will be</dd></div></dl></details>
+<div class="notes"><h3>Notes</h3><ul><li>Śruti tells the renunciant to give up topknot and thread; to keep them would make her words a burden.</li></ul></div>
+</article>
+<article class="v" id="v42">
+<a class="num" href="#v42" title="Verse 42">४२</a>
+<p class="mula" lang="sa">अनाकार्य किमायातः किमाह्वानं तपस्विनाम् ।<br>इत्यादिकं वचः शृण्वन् सत्यवत्यात्मजस्तदा ॥</p>
+<p class="tr">“Why have you come without being called?” “What need have ascetics of a call?” Hearing such words, the son of Satyavatī then</p>
+<details class="g"><summary><span lang="sa">पदार्थाः</span> Word by word</summary><dl><div><dt lang="sa">अन्-आकार्य</dt><dd>without being called</dd></div><div><dt lang="sa">किम्</dt><dd>why</dd></div><div><dt lang="sa">आयातः</dt><dd>come</dd></div><div><dt lang="sa">किम्</dt><dd>what</dd></div><div><dt lang="sa">आह्वानम्</dt><dd>a call</dd></div><div><dt lang="sa">तपस्विनाम्</dt><dd>for ascetics</dd></div><div><dt lang="sa">इति-आदिकम्</dt><dd>such and the like</dd></div><div><dt lang="sa">वचः</dt><dd>words</dd></div><div><dt lang="sa">शृण्वन्</dt><dd>hearing</dd></div><div><dt lang="sa">सत्यवती-आत्मजः</dt><dd>the son of Satyavatī, Vyāsa</dd></div><div><dt lang="sa">तदा</dt><dd>then</dd></div></dl></details>
+</article>
+<article class="v" id="v43">
+<a class="num" href="#v43" title="Verse 43">४३</a>
+<p class="mula" lang="sa">प्रोचे मण्डनमिश्रं तमनाकार्यागतोऽपि यः ।<br>विष्णुरेवेति मन्तव्यो नात्र कार्या विचारणा ॥</p>
+<p class="tr">said to Maṇḍanamiśra: “One who has come even without being called is to be thought of as Viṣṇu himself. No question need be raised about it.</p>
+<details class="g"><summary><span lang="sa">पदार्थाः</span> Word by word</summary><dl><div><dt lang="sa">प्रोचे</dt><dd>said</dd></div><div><dt lang="sa">मण्डनमिश्रम्</dt><dd>to Maṇḍanamiśra</dd></div><div><dt lang="sa">तम्</dt><dd>that</dd></div><div><dt lang="sa">अन्-आकार्य</dt><dd>without being called</dd></div><div><dt lang="sa">आगतः अपि</dt><dd>even come</dd></div><div><dt lang="sa">यः</dt><dd>who</dd></div><div><dt lang="sa">विष्णुः एव इति</dt><dd>as Viṣṇu himself</dd></div><div><dt lang="sa">मन्तव्यः</dt><dd>to be thought</dd></div><div><dt lang="sa">न</dt><dd>not</dd></div><div><dt lang="sa">अत्र</dt><dd>here</dd></div><div><dt lang="sa">कार्या</dt><dd>to be made</dd></div><div><dt lang="sa">विचारणा</dt><dd>question</dd></div></dl></details>
+</article>
+<article class="v" id="v44">
+<a class="num" href="#v44" title="Verse 44">४४</a>
+<p class="mula" lang="sa">अयं परं तु संन्यासी सुकृतात्ते समागतः ।<br>जाने महत्त्वमेतस्य पुरैव ज्ञानचक्षुषा ॥</p>
+<p class="tr">“And this one, besides, is a renunciant, who has come because of your good deeds. With the eye of knowledge I know his greatness from before.</p>
+<details class="g"><summary><span lang="sa">पदार्थाः</span> Word by word</summary><dl><div><dt lang="sa">अयम्</dt><dd>this one</dd></div><div><dt lang="sa">परम् तु</dt><dd>but moreover</dd></div><div><dt lang="sa">संन्यासी</dt><dd>a renunciant</dd></div><div><dt lang="sa">सुकृतात्</dt><dd>from the good deeds</dd></div><div><dt lang="sa">ते</dt><dd>your</dd></div><div><dt lang="sa">समागतः</dt><dd>has come</dd></div><div><dt lang="sa">जाने</dt><dd>I know</dd></div><div><dt lang="sa">महत्त्वम्</dt><dd>the greatness</dd></div><div><dt lang="sa">एतस्य</dt><dd>of him</dd></div><div><dt lang="sa">पुरा एव</dt><dd>already</dd></div><div><dt lang="sa">ज्ञान-चक्षुषा</dt><dd>with the eye of knowledge</dd></div></dl></details>
+</article>
+<article class="v" id="v45">
+<a class="num" href="#v45" title="Verse 45">४५</a>
+<p class="mula" lang="sa">अस्मै पाद्यं प्रदेह्यद्य भास्वते चन्द्रमा इव ।<br>सत्यवत्यात्मजेनोक्तं दातुं पाद्यं समुद्यतम् ॥</p>
+<p class="tr">“Give him water for his feet now, as the moon to the sun.” At the word of Satyavatī’s son, Maṇḍana got ready to give the water for the feet;</p>
+<details class="g"><summary><span lang="sa">पदार्थाः</span> Word by word</summary><dl><div><dt lang="sa">अस्मै</dt><dd>to him</dd></div><div><dt lang="sa">पाद्यम्</dt><dd>water for the feet</dd></div><div><dt lang="sa">प्रदेहि</dt><dd>give</dd></div><div><dt lang="sa">अद्य</dt><dd>now</dd></div><div><dt lang="sa">भास्वते</dt><dd>to the sun</dd></div><div><dt lang="sa">चन्द्रमाः</dt><dd>the moon</dd></div><div><dt lang="sa">इव</dt><dd>like</dd></div><div><dt lang="sa">सत्यवती-आत्मजेन</dt><dd>by the son of Satyavatī</dd></div><div><dt lang="sa">उक्तम्</dt><dd>told</dd></div><div><dt lang="sa">दातुम्</dt><dd>to give</dd></div><div><dt lang="sa">पाद्यम्</dt><dd>water for the feet</dd></div><div><dt lang="sa">समुद्यतम्</dt><dd>ready</dd></div></dl></details>
+</article>
+<article class="v" id="v46">
+<a class="num" href="#v46" title="Verse 46">४६</a>
+<p class="mula" lang="sa">तदा मण्डनमिश्रं तमवादीद्देशिकेश्वरः ।<br>नाऽहं भिक्षार्थमायातो वादभिक्षां प्रदेहि मे ॥</p>
+<p class="tr">and then the lord of teachers said to Maṇḍanamiśra: “I have not come for food. Give me the alms of debate.”</p>
+<details class="g"><summary><span lang="sa">पदार्थाः</span> Word by word</summary><dl><div><dt lang="sa">तदा</dt><dd>then</dd></div><div><dt lang="sa">मण्डनमिश्रम्</dt><dd>to Maṇḍanamiśra</dd></div><div><dt lang="sa">तम्</dt><dd>that</dd></div><div><dt lang="sa">अवादीत्</dt><dd>said</dd></div><div><dt lang="sa">देशिक-ईश्वरः</dt><dd>the lord of teachers</dd></div><div><dt lang="sa">न</dt><dd>not</dd></div><div><dt lang="sa">अहम्</dt><dd>I</dd></div><div><dt lang="sa">भिक्षा-अर्थम्</dt><dd>for alms of food</dd></div><div><dt lang="sa">आयातः</dt><dd>come</dd></div><div><dt lang="sa">वाद-भिक्षाम्</dt><dd>the alms of debate</dd></div><div><dt lang="sa">प्रदेहि</dt><dd>give</dd></div><div><dt lang="sa">मे</dt><dd>me</dd></div></dl></details>
+<div class="notes"><h3>Notes</h3><ul><li>The same request is in <a href="chapter_08.html#v36" title="Mādhava’s Śaṅkaradigvijaya">SD 8.36</a>.</li></ul></div>
+</article>
+<article class="v" id="v47">
+<a class="num" href="#v47" title="Verse 47">४७</a>
+<p class="mula" lang="sa">तदाकर्ण्य गुरोर्वाक्यं विस्मयाविष्टमानसः ।<br>कुरु भिक्षां यतिश्रेष्ठ प्रसङ्गस्तदनन्तरम् ॥</p>
+<p class="tr">Hearing the teacher’s words, his mind filled with wonder, [he said]: “Take your meal, best of ascetics, and let the debate be after it.”</p>
+<details class="g"><summary><span lang="sa">पदार्थाः</span> Word by word</summary><dl><div><dt lang="sa">तत्</dt><dd>that</dd></div><div><dt lang="sa">आकर्ण्य</dt><dd>having heard</dd></div><div><dt lang="sa">गुरोः</dt><dd>the teacher’s</dd></div><div><dt lang="sa">वाक्यम्</dt><dd>word</dd></div><div><dt lang="sa">विस्मय-आविष्ट-मानसः</dt><dd>whose mind was filled with wonder</dd></div><div><dt lang="sa">कुरु</dt><dd>do</dd></div><div><dt lang="sa">भिक्षाम्</dt><dd>the alms meal</dd></div><div><dt lang="sa">यति-श्रेष्ठ</dt><dd>O best of ascetics</dd></div><div><dt lang="sa">प्रसङ्गः</dt><dd>the discussion</dd></div><div><dt lang="sa">तत्-अनन्तरम्</dt><dd>after that</dd></div></dl></details>
+</article>
+<article class="v" id="v48">
+<a class="num" href="#v48" title="Verse 48">४८</a>
+<p class="mula" lang="sa">जायतामिति निश्चित्य ततः कर्म चकार सः ॥</p>
+<p class="tr">“So be it”: with this settled, he went on with the rite.</p>
+<details class="g"><summary><span lang="sa">पदार्थाः</span> Word by word</summary><dl><div><dt lang="sa">जायताम्</dt><dd>let it be</dd></div><div><dt lang="sa">इति</dt><dd>thus</dd></div><div><dt lang="sa">निश्चित्य</dt><dd>having settled</dd></div><div><dt lang="sa">ततः</dt><dd>then</dd></div><div><dt lang="sa">कर्म</dt><dd>the rite</dd></div><div><dt lang="sa">चकार</dt><dd>did</dd></div><div><dt lang="sa">सः</dt><dd>he</dd></div></dl></details>
+<div class="notes"><h3>Notes</h3><ul><li>The edition prints this as a verse of one line.</li></ul></div>
+</article>
+<article class="v" id="v49">
+<a class="num" href="#v49" title="Verse 49">४९</a>
+<p class="sp"><span lang="sa">विज्ञानकन्दः</span> Vijñānakanda</p>
+<p class="mula" lang="sa">गत्वा मण्डनमिश्रसद्म तदनु स्थित्वा च पाद्यस्थले<br>स्वासीनं यतिपुङ्गवं स कुपितो दृष्ट्वा निनिन्दाऽधिकम् ।<br>श्रीमच्छङ्करदेशिकेश्वरवरस्तस्योत्तरं दत्तवान्<br>श्राद्धानन्तरमेव वाङ्मुखविधौ तौ निश्चयं चक्रतुः ॥</p>
+<p class="tr">“He went to Maṇḍanamiśra’s mansion, and then took his place where the feet are washed. Maṇḍana saw the great ascetic sitting at his ease, and in anger reviled him much; and the revered Śaṅkara, excellent lord of teachers, gave him his answer. They agreed on holding a debate right after the <i>śrāddha</i>.”</p>
+<details class="g"><summary><span lang="sa">पदार्थाः</span> Word by word</summary><dl><div><dt lang="sa">गत्वा</dt><dd>having gone to</dd></div><div><dt lang="sa">मण्डनमिश्र-सद्म</dt><dd>Maṇḍanamiśra’s mansion</dd></div><div><dt lang="sa">तदनु</dt><dd>after that</dd></div><div><dt lang="sa">स्थित्वा</dt><dd>having stood</dd></div><div><dt lang="sa">च</dt><dd>and</dd></div><div><dt lang="sa">पाद्य-स्थले</dt><dd>at the place for foot water</dd></div><div><dt lang="sa">सु-आसीनम्</dt><dd>sitting at ease</dd></div><div><dt lang="sa">यति-पुङ्गवम्</dt><dd>the great ascetic</dd></div><div><dt lang="sa">सः</dt><dd>he</dd></div><div><dt lang="sa">कुपितः</dt><dd>angry</dd></div><div><dt lang="sa">दृष्ट्वा</dt><dd>having seen</dd></div><div><dt lang="sa">निनिन्द</dt><dd>reviled</dd></div><div><dt lang="sa">अधिकम्</dt><dd>much</dd></div><div><dt lang="sa">श्रीमत्-शङ्कर-देशिक-ईश्वर-वरः</dt><dd>the revered Śaṅkara, excellent lord of teachers</dd></div><div><dt lang="sa">तस्य</dt><dd>to him</dd></div><div><dt lang="sa">उत्तरम्</dt><dd>an answer</dd></div><div><dt lang="sa">दत्तवान्</dt><dd>gave</dd></div><div><dt lang="sa">श्राद्ध-अनन्तरम् एव</dt><dd>right after the <i>śrāddha</i></dd></div><div><dt lang="sa">वाङ्मुख-विधौ</dt><dd>on holding a debate</dd></div><div><dt lang="sa">तौ</dt><dd>the two</dd></div><div><dt lang="sa">निश्चयम्</dt><dd>decision</dd></div><div><dt lang="sa">चक्रतुः</dt><dd>made</dd></div></dl></details>
+</article>
+<article class="v" id="v50">
+<a class="num" href="#v50" title="Verse 50">५०</a>
+<p class="mula" lang="sa">श्रीचिद्विलास कथितं भवता पुरा मे<br>श्राद्धं विधाय तदनन्तरमेव वादे ।<br>निश्चिक्यतुस्तदनु वा किमकुर्वतां तौ<br>व्यक्तं तदद्य वद सर्वकलाकुलेन्द्र ॥</p>
+<p class="tr">“Revered Cidvilāsa, you have told me how they settled on a debate right after the <i>śrāddha</i> was done. What did the two do then? Tell me that clearly now, lord of the whole family of arts.”</p>
+<details class="g"><summary><span lang="sa">पदार्थाः</span> Word by word</summary><dl><div><dt lang="sa">श्री-चिद्विलास</dt><dd>revered Cidvilāsa</dd></div><div><dt lang="sa">कथितम्</dt><dd>told</dd></div><div><dt lang="sa">भवता</dt><dd>by you</dd></div><div><dt lang="sa">पुरा</dt><dd>before</dd></div><div><dt lang="sa">मे</dt><dd>to me</dd></div><div><dt lang="sa">श्राद्धम्</dt><dd>the <i>śrāddha</i></dd></div><div><dt lang="sa">विधाय</dt><dd>having done</dd></div><div><dt lang="sa">तत्-अनन्तरम् एव</dt><dd>right after that</dd></div><div><dt lang="sa">वादे</dt><dd>on a debate</dd></div><div><dt lang="sa">निश्चिक्यतुः</dt><dd>the two settled</dd></div><div><dt lang="sa">तदनु</dt><dd>after that</dd></div><div><dt lang="sa">वा</dt><dd>or</dd></div><div><dt lang="sa">किम्</dt><dd>what</dd></div><div><dt lang="sa">अकुर्वताम्</dt><dd>did they do</dd></div><div><dt lang="sa">तौ</dt><dd>the two</dd></div><div><dt lang="sa">व्यक्तम्</dt><dd>clearly</dd></div><div><dt lang="sa">तत्</dt><dd>that</dd></div><div><dt lang="sa">अद्य</dt><dd>now</dd></div><div><dt lang="sa">वद</dt><dd>tell</dd></div><div><dt lang="sa">सर्व-कला-कुल-इन्द्र</dt><dd>O lord of the family of all the arts</dd></div></dl></details>
+<div class="notes"><h3>Notes</h3><ul><li>Readings: <span lang="sa">सर्वं किलाकुलाद्रे</span> A; <span lang="sa">सर्वकलाकुलाद्रे</span> B, “mountain of the family of all the arts”.</li></ul></div>
+</article>
+<article class="v" id="v51">
+<a class="num" href="#v51" title="Verse 51">५१</a>
+<p class="sp"><span lang="sa">श्रीचिद्विलासः</span> Cidvilāsa</p>
+<p class="mula" lang="sa">विज्ञानकन्द कथयामि कथामुदाराम्<br>श्रीदेशिकेश्वरकृतां तदनु प्रभूताम् ।<br>आकर्णयाऽद्य निरवद्ययशोविशेषाम्<br>लोकोपकारकृतये कृतनैकरूपाम् ॥</p>
+<p class="tr">“Vijñānakanda, I shall tell the noble story of what the lord of teachers did next, a great story. Hear it now: a tale of faultless and singular glory, shaped in many forms for the good of the world.”</p>
+<details class="g"><summary><span lang="sa">पदार्थाः</span> Word by word</summary><dl><div><dt lang="sa">विज्ञानकन्द</dt><dd>O Vijñānakanda</dd></div><div><dt lang="sa">कथयामि</dt><dd>I tell</dd></div><div><dt lang="sa">कथाम्</dt><dd>the story</dd></div><div><dt lang="sa">उदाराम्</dt><dd>noble</dd></div><div><dt lang="sa">श्री-देशिक-ईश्वर-कृताम्</dt><dd>made by the revered lord of teachers</dd></div><div><dt lang="sa">तदनु</dt><dd>after that</dd></div><div><dt lang="sa">प्रभूताम्</dt><dd>great</dd></div><div><dt lang="sa">आकर्णय</dt><dd>hear</dd></div><div><dt lang="sa">अद्य</dt><dd>now</dd></div><div><dt lang="sa">निरवद्य-यशः-विशेषाम्</dt><dd>of faultless, singular glory</dd></div><div><dt lang="sa">लोक-उपकार-कृतये</dt><dd>for doing good to the world</dd></div><div><dt lang="sa">कृत-न-एक-रूपाम्</dt><dd>made of more than one form</dd></div></dl></details>
+</article>
+<article class="v" id="colophon">
+<p class="mula" lang="sa">इति श्रीमत्परमहंसपरिव्राजकाचार्यश्रीचिद्विलासयतीन्द्रविज्ञानकन्दतपोधनेन्द्रसंवादे शङ्करविजयविलासे सप्तदशोऽध्यायः ॥</p>
+<p class="tr">Here, in the <i>Śaṅkaravijayavilāsa</i>, the dialogue between the revered Cidvilāsa, lord of ascetics, teacher among the <i>paramahaṃsa</i> wanderers, and Vijñānakanda, lord among those whose wealth is austerity, ends the seventeenth chapter.</p>
+</article><nav class="nav"><a href="chidvilasa_16.html">‹ Previous</a><a href="index_chidvilasa.html">Contents</a><a href="chidvilasa_18.html">Next ›</a></nav></main><script>
+const $=(s,r=document)=>[...r.querySelectorAll(s)],get=k=>{try{return localStorage.getItem('dig.'+k)}catch(e){return null}},
+put=(k,v)=>{try{localStorage.setItem('dig.'+k,v)}catch(e){}};
+for(const c of $('#bar input[type=checkbox]')){
+  const s=get(c.name);if(s!==null)c.checked=s==='1';
+  const f=()=>{if(c.name==='sa')document.body.classList.toggle('nosa',!c.checked);else $('details.'+c.name).forEach(d=>d.open=c.checked)};
+  f();c.onchange=()=>{const at=$('.v').find(v=>v.getBoundingClientRect().bottom>80),y=at&&at.getBoundingClientRect().top;
+    put(c.name,c.checked?'1':'0');f();if(at)scrollBy(0,at.getBoundingClientRect().top-y)};
+}
+const form=document.querySelector('#bar form');
+form.onsubmit=e=>{e.preventDefault();const n=form.go.value;if(document.getElementById('v'+n))location.hash='v'+n};
+if(location.hash){const t=document.getElementById(location.hash.slice(1));if(t)t.scrollIntoView()}
+let was=[];addEventListener('beforeprint',()=>{was=$('details').filter(d=>!d.open);was.forEach(d=>d.open=true)});
+addEventListener('afterprint',()=>was.forEach(d=>d.open=false));
+</script>
+</body>
+</html>
